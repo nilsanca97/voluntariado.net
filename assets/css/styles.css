@@ -637,9 +637,10 @@ ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
 .estacion[aria-current="step"] .estacion__punto { background: var(--lima); color: var(--tinta); border-color: var(--lima); box-shadow: 0 0 0 6px rgba(196, 242, 29, .25); }
 .estacion[aria-current="step"] .estacion__nombre { color: var(--tinta); }
 .metro__foto { position: relative; height: 460px; border-radius: 32px; overflow: hidden; background: var(--noche-2); }
-.metro__foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1); transition: opacity .7s ease, transform 1.2s ease; }
+.metro__foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 28px 28px 56px; box-sizing: border-box; opacity: 0; transform: scale(1); transition: opacity .7s ease, transform 1.2s ease; }
 .metro__foto img.activa { opacity: 1; transform: scale(1.04); }
-.metro__foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(13, 10, 13, .8), rgba(13, 10, 13, 0) 55%); pointer-events: none; }
+.metro__foto { background: radial-gradient(circle at 50% 42%, rgba(206, 11, 165, .35), rgba(30, 22, 32, 0) 62%), var(--noche-2); }
+.metro__foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(13, 10, 13, .55), rgba(13, 10, 13, 0) 30%); pointer-events: none; }
 .metro__pie { position: absolute; left: 28px; right: 28px; bottom: 24px; z-index: 1; display: flex; justify-content: space-between; align-items: flex-end; }
 .metro__num { font-size: 88px; line-height: .8; font-weight: 200; letter-spacing: -.06em; color: var(--sobre-oscuro); }
 .metro__flechas { display: flex; gap: 8px; }
