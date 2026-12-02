@@ -395,6 +395,26 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
 .hero h1 { font-size: clamp(40px, 5vw, 72px); line-height: 1; font-weight: 300; letter-spacing: -.05em; }
 .hero h1 em { font-style: italic; font-weight: 400; color: var(--magenta-oscuro); }
 .hero__lead { max-width: 540px; font-size: 16px; line-height: 1.6; color: var(--sobre-oscuro-2); }
+/* Pie de la primera pantalla con chips de sección (como GTS · comportamiento de los chips del HUB, en magenta) */
+.hero__pie {
+  flex: 1 0 100%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px 40px;
+  margin-top: 8px; padding-top: 28px; border-top: 1px solid rgba(248, 241, 246, .22);
+}
+.hero__pie .hero__lead { flex: 1 1 380px; }
+.hero__anclas ul { display: flex; flex-wrap: wrap; gap: 12px; list-style: none; margin: 0; padding: 0; }
+.hero__ancla {
+  display: inline-flex; align-items: center; min-height: var(--toque); padding: 0 20px; border-radius: 100px;
+  border: 1px solid rgba(248, 241, 246, .3); background: rgba(13, 10, 13, .3); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  color: var(--sobre-oscuro); font-size: 14.5px; font-weight: 600; letter-spacing: .01em; text-decoration: none; white-space: nowrap;
+  transition: background-color .4s ease, color .4s ease, border-color .4s ease;
+}
+.hero__ancla:hover, .hero__ancla:focus-visible { background: var(--magenta); color: var(--blanco); border-color: var(--magenta); }
+.hero__ancla:focus-visible { outline-color: var(--blanco); }
+@media (max-width: 760px) {
+  .hero__pie { padding-top: 20px; gap: 18px; }
+  .hero__anclas ul { gap: 10px; }
+  .hero__ancla { padding: 0 16px; font-size: 14px; }
+}
 
 @media (max-width: 760px) {
   .hero { padding: calc(var(--cab-total) + 150px) var(--gutter) 40px; min-height: 0; }
