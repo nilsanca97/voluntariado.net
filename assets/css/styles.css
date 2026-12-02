@@ -249,10 +249,9 @@ ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
 }
 .buscador input::placeholder { color: var(--sobre-oscuro-tenue); }
 
-@media (max-width: 1439px) {
-  .nav-principal ul { gap: 0 16px; }
-  .cab__barra { gap: 8px 14px; padding-left: 18px; }
-}
+/* Cabecera compacta: el menú cabe en una línea con la sección activa en negrita */
+.nav-principal ul { gap: 0 16px; }
+.cab__barra { gap: 8px 14px; padding-left: 18px; }
 @media (max-width: 1279px) {
   .cab__barra { padding: 6px 6px 6px 18px; }
   .btn-menu { display: inline-flex; }
@@ -282,7 +281,7 @@ ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
   .logo__fund { font-size: 9px; }
   .logo__nombre { font-size: 15px; }
 }
-@media (max-width: 380px) {
+@media (max-width: 440px) {
   .logo__fund, .logo__sep { display: none; }
 }
 
