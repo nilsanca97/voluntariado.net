@@ -1,0 +1,17 @@
+# Render Blueprint · prototipo estático de voluntariado.net
+# Static Site sin paso de build: Render publica la raíz del repositorio tal cual.
+services:
+  - type: web
+    name: voluntariado-prototipo
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: true
+    headers:
+      # Es un prototipo: que no lo indexen los buscadores
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex, nofollow
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=3600

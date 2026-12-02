@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voluntariado.net · Encuentra tu forma de ayudar</title>
+<meta name="description" content="Te orientamos para empezar, te conectamos con más de 790 entidades de voluntariado y te ayudamos a formarte. Gratis y sin registro.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0D0A0D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300..800;1,300..700&amp;display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23CE0BA5'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23C4F21D'/%3E%3C/svg%3E">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body data-seccion="">
+<!-- CABECERA -->
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cab" id="cabecera">
+  <div class="cab__top">
+    <nav class="cab__eco" aria-label="Ecosistema Conecta+">
+      <span class="cab__eco-tit" aria-hidden="true">Ecosistema</span>
+      <ul role="list">
+        <li><a href="#" target="_blank" rel="noopener" class="ext">Fundación Conecta+<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a href="#" target="_blank" rel="noopener" class="ext">Gestión Tercer Sector<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a href="#" target="_blank" rel="noopener" class="ext">Conecta IA<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+      </ul>
+    </nav>
+    <a class="cab__entidades" href="para-entidades.html"><span class="punto-lima" aria-hidden="true"></span>¿Eres una entidad? Publica aquí</a>
+  </div>
+  <div class="cab__barra">
+    <a class="logo" href="index.html">
+      <span class="logo__fund">Fundación Conecta<b>+</b><span class="sr">:</span></span>
+      <span class="logo__sep" aria-hidden="true"></span>
+      <span class="logo__nombre">voluntariado<span>.net</span><span class="sr">, inicio</span></span>
+    </a>
+    <nav class="nav-principal" id="menu-principal" aria-label="Principal">
+      <ul role="list">
+        <li><a href="conoce.html">Conoce el voluntariado</a></li>
+        <li><a href="6-pasos.html">Hazte voluntario/a</a></li>
+        <li><a href="formate.html">Fórmate</a></li>
+        <li><a href="actualidad.html">Actualidad y recursos</a></li>
+        <li><a href="#">Contacta</a></li>
+      </ul>
+      <div class="nav-principal__extra">
+        <p>Ecosistema Conecta+</p>
+        <ul role="list">
+          <li><a href="#" target="_blank" rel="noopener" class="ext">Fundación Conecta+<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+          <li><a href="#" target="_blank" rel="noopener" class="ext">Gestión Tercer Sector<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+          <li><a href="#" target="_blank" rel="noopener" class="ext">Conecta IA<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="cab__acciones">
+      <button type="button" class="btn-icono" id="btn-buscar" aria-expanded="false" aria-controls="buscador">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+        <span class="sr">Buscar</span>
+      </button>
+      <a class="btn cab__cta" href="6-pasos.html">Hazte voluntario/a <span aria-hidden="true">→</span></a>
+      <button type="button" class="btn-icono btn-menu" id="btn-menu" aria-expanded="false" aria-controls="menu-principal">
+        <svg class="ico-abrir" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        <svg class="ico-cerrar" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+        <span class="sr">Menú</span>
+      </button>
+    </div>
+  </div>
+  <div class="buscador" id="buscador" hidden>
+    <form action="directorio.html" method="get" role="search" aria-label="Buscar en voluntariado.net">
+      <label class="sr" for="q-global">Buscar entidades por nombre</label>
+      <input id="q-global" name="q" type="search" placeholder="Busca una entidad por nombre…" autocomplete="off">
+      <button type="submit" class="btn">Buscar <span aria-hidden="true">→</span></button>
+    </form>
+  </div>
+</header>
+<!-- /CABECERA -->
+
+<main id="contenido" tabindex="-1">
+  <section class="hero hero--inicio" style="--hero-pos: 50% 40%">
+    <img class="hero__img" src="assets/img/hero-inicio-1920.jpg" srcset="assets/img/hero-inicio-960.jpg 960w, assets/img/hero-inicio-1920.jpg 1920w" sizes="100vw" alt="" fetchpriority="high">
+    <div class="hero__in">
+      <div class="hero__txt">
+        <p class="hero__miga">Orientación · Entidades · Ofertas · Formación</p>
+        <h1>Encuentra tu forma<br><em>de ayudar.</em></h1>
+        <p class="hero__lead">Te orientamos para empezar, te conectamos con más de 790 entidades de voluntariado y te ayudamos a formarte. Gratis y sin registro.</p>
+        <div class="botones">
+          <a href="6-pasos.html" class="btn">Empieza en 6 pasos <span aria-hidden="true">→</span></a>
+          <a href="directorio.html" class="btn2">Busca una entidad</a>
+        </div>
+      </div>
+      <form class="rapida" id="busqueda-rapida" action="directorio.html" method="get" aria-labelledby="rapida-tit">
+        <h2 class="rapida__tit" id="rapida-tit">¿Qué <em>buscas?</em></h2>
+        <label>Busco
+          <select name="busco" id="rapida-busco">
+            <option value="directorio.html">Entidades</option>
+            <option value="ofertas.html">Ofertas de voluntariado</option>
+            <option value="formate.html">Cursos</option>
+          </select>
+        </label>
+        <label>Tipo de voluntariado
+          <select name="tipo">
+            <option value="">Todos</option>
+            <option>Social</option><option>Ambiental</option><option>Educativo</option><option>Socio-sanitario</option><option>Comunitario</option><option>Cultural</option><option>Deportivo</option><option>Ocio y tiempo libre</option><option>Internacional de cooperación</option><option>Protección civil</option>
+          </select>
+        </label>
+        <label>Provincia
+          <select name="provincia">
+            <option value="">Todas</option><option>Online</option><optgroup label="Andalucía"><option>Almería</option><option>Cádiz</option><option>Córdoba</option><option>Granada</option><option>Huelva</option><option>Jaén</option><option>Málaga</option><option>Sevilla</option></optgroup><optgroup label="Aragón"><option>Huesca</option><option>Teruel</option><option>Zaragoza</option></optgroup><optgroup label="Asturias"><option>Asturias</option></optgroup><optgroup label="Canarias"><option>Las Palmas</option><option>Santa Cruz de Tenerife</option></optgroup><optgroup label="Cantabria"><option>Cantabria</option></optgroup><optgroup label="Castilla y León"><option>Ávila</option><option>Burgos</option><option>León</option><option>Palencia</option><option>Salamanca</option><option>Segovia</option><option>Soria</option><option>Valladolid</option><option>Zamora</option></optgroup><optgroup label="Castilla-La Mancha"><option>Albacete</option><option>Ciudad Real</option><option>Cuenca</option><option>Guadalajara</option><option>Toledo</option></optgroup><optgroup label="Cataluña"><option>Barcelona</option><option>Girona</option><option>Lleida</option><option>Tarragona</option></optgroup><optgroup label="Ceuta"><option>Ceuta</option></optgroup><optgroup label="Comunidad de Madrid"><option>Madrid</option></optgroup><optgroup label="Comunidad Foral de Navarra"><option>Navarra</option></optgroup><optgroup label="Comunitat Valenciana"><option>Alicante</option><option>Castellón</option><option>Valencia</option></optgroup><optgroup label="Extremadura"><option>Badajoz</option><option>Cáceres</option></optgroup><optgroup label="Galicia"><option>A Coruña</option><option>Lugo</option><option>Ourense</option><option>Pontevedra</option></optgroup><optgroup label="Illes Balears"><option>Illes Balears</option></optgroup><optgroup label="La Rioja"><option>La Rioja</option></optgroup><optgroup label="Melilla"><option>Melilla</option></optgroup><optgroup label="País Vasco"><option>Álava</option><option>Bizkaia</option><option>Gipuzkoa</option></optgroup><optgroup label="Región de Murcia"><option>Murcia</option></optgroup><option>Fuera de España</option>
+          </select>
+        </label>
+        <button type="submit">Buscar <span aria-hidden="true">→</span></button>
+      </form>
+    </div>
+  </section>
+
+  <div class="cifras">
+    <h2 class="sr">Cifras</h2>
+    <ul role="list">
+      <li><em>790</em> entidades</li>
+      <li><em>10</em> tipos de voluntariado</li>
+      <li><em>13</em> cursos abiertos</li>
+      <li><em>0 €</em> sin registro</li>
+      <li><em>6</em> pasos para empezar</li>
+    </ul>
+  </div>
+
+  <section class="seccion" aria-labelledby="quien-tit">
+    <div class="contenedor pila" style="--pila: 48px">
+      <div class="cabecera-seccion cabecera-seccion--derecha">
+        <div class="cabecera-seccion__titulo"><p class="lab">Dos puertas de entrada</p><h2 class="h2" id="quien-tit">Para <span class="it">quién.</span></h2></div>
+      </div>
+      <div class="puertas">
+        <div class="puerta">
+          <h3 class="puerta__tit">Quiero ayudar</h3>
+          <p>Si quieres hacer voluntariado y no sabes por dónde empezar, o ya sabes qué buscas.</p>
+          <div class="lista-enlaces">
+            <a href="6-pasos.html">No sé por dónde empezar <span class="circ" aria-hidden="true">→</span></a>
+            <a href="directorio.html">Busco una entidad cerca <span class="circ" aria-hidden="true">→</span></a>
+            <a href="ofertas.html">Quiero ver ofertas abiertas <span class="circ" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="puerta">
+          <h3 class="puerta__tit puerta__tit--magenta">Soy una entidad</h3>
+          <p>Si buscas personas voluntarias o quieres dar a conocer tu formación.</p>
+          <div class="lista-enlaces">
+            <a href="para-entidades.html#entidad">Añade tu entidad al directorio <span class="circ" aria-hidden="true">→</span></a>
+            <a href="para-entidades.html#oferta">Publica una oferta <span class="circ" aria-hidden="true">→</span></a>
+            <a href="para-entidades.html#curso">Anuncia un curso <span class="circ" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--rosa" style="padding-bottom: 72px" aria-labelledby="tipos-tit">
+    <div class="contenedor pila" style="--pila: 32px">
+      <div class="cabecera-seccion">
+        <div class="cabecera-seccion__titulo"><p class="lab">01 · Tipos de voluntariado</p><h2 class="h2" id="tipos-tit">Diez formas<br><span class="it">de ayudar.</span></h2></div>
+        <p class="intro">Los ámbitos que reconoce la Ley 45/2015. Pasa el ratón o pulsa sobre cada uno para saber más.</p>
+      </div>
+      <ul class="cortinas" role="list">
+        <li class="cortina" data-cortina style="--pos: 62%">
+          <img src="assets/img/tipo-social.jpg" alt="" loading="lazy" width="1280" height="450">
+          <div class="cortina__panel">
+            <h3 class="cortina__h"><button type="button" class="cortina__btn" aria-expanded="false" aria-controls="tipo-social">Social<span class="cortina__mas" aria-hidden="true">+</span></button></h3>
+            <div class="cortina__det" id="tipo-social"><div>
+              <p>Acompañar a personas en situación de vulnerabilidad: infancia, mayores, discapacidad, migración, sinhogarismo, prisiones…</p>
+              <a href="directorio.html?tipo=Social">Encuentra organizaciones de voluntariado social <span aria-hidden="true">→</span></a>
+            </div></div>
+          </div>
+        </li>
+        <li class="cortina" data-cortina style="--pos: 55%">
+          <img src="assets/img/tipo-ambiental.jpg" alt="" loading="lazy" width="1280" height="450">
+          <div class="cortina__panel">
+            <h3 class="cortina__h"><button type="button" class="cortina__btn" aria-expanded="false" aria-controls="tipo-ambiental">Ambiental<span class="cortina__mas" aria-hidden="true">+</span></button></h3>
+            <div class="cortina__det" id="tipo-ambiental"><div>
+              <p>Cuidar espacios naturales, limpiar entornos y sensibilizar sobre el medio ambiente.</p>
+              <a href="directorio.html?tipo=Ambiental">Encuentra organizaciones de voluntariado ambiental <span aria-hidden="true">→</span></a>
+            </div></div>
+          </div>
+        </li>
+        <li class="cortina" data-cortina style="--pos: 18%">
+          <img src="assets/img/tipo-educativo.jpg" alt="" loading="lazy" width="1280" height="450">
+          <div class="cortina__panel">
+            <h3 class="cortina__h"><button type="button" class="cortina__btn" aria-expanded="false" aria-controls="tipo-educativo">Educativo<span class="cortina__mas" aria-hidden="true">+</span></button></h3>
+            <div class="cortina__det" id="tipo-educativo"><div>
+              <p>Apoyar procesos de aprendizaje dentro y fuera de la escuela.</p>
+              <a href="directorio.html?tipo=Educativo">Encuentra organizaciones de voluntariado educativo <span aria-hidden="true">→</span></a>
+            </div></div>
+          </div>
+        </li>
+        <li class="cortina" data-cortina style="--pos: 82%">
+          <img src="assets/img/tipo-sociosanitario.jpg" alt="" loading="lazy" width="1280" height="450">
+          <div class="cortina__panel">
+            <h3 class="cortina__h"><button type="button" class="cortina__btn" aria-expanded="false" aria-controls="tipo-sociosanitario">Socio-sanitario<span class="cortina__mas" aria-hidden="true">+</span></button></h3>
+            <div class="cortina__det" id="tipo-sociosanitario"><div>
+              <p>Estar junto a personas enfermas y sus familias, y colaborar en la promoción de la salud.</p>
+              <a href="directorio.html?tipo=Socio-sanitario">Encuentra organizaciones de voluntariado socio-sanitario <span aria-hidden="true">→</span></a>
+            </div></div>
+          </div>
+        </li>
+        <li class="cortina" data-cortina style="--pos: 40%">
+          <img src="assets/img/tipo-comunitario.jpg" alt="" loading="lazy" width="1280" height="450">
+          <div class="cortina__panel">
+            <h3 class="cortina__h"><button type="button" class="cortina__btn" aria-expanded="false" aria-controls="tipo-comunitario">Comunitario<span class="cortina__mas" aria-hidden="true">+</span></button></h3>
+            <div class="cortina__det" id="tipo-comunitario"><div>
+              <p>Mejorar la vida del barrio o del pueblo junto a vecinas y vecinos.</p>
+              <a href="directorio.html?tipo=Comunitario">Encuentra organizaciones de voluntariado comunitario <span aria-hidden="true">→</span></a>
+            </div></div>
+          </div>
+        </li>
+        <li class="cortina" data-cortina style="--pos: 48%">
+          <img src="assets/img/tipo-cultural.jpg" alt="" loading="lazy" width="1280" height="450">
+          <div class="cortina__panel">
+            <h3 class="cortina__h"><button type="button" class="cortina__btn" aria-expanded="false" aria-controls="tipo-cultural">Cultural<span class="cortina__mas" aria-hidden="true">+</span></button></h3>
+            <div class="cortina__det" id="tipo-cultural"><div>
+              <p>Dar vida a fiestas, bibliotecas, museos y actividades culturales de tu entorno.</p>
+              <a href="directorio.html?tipo=Cultural">Encuentra organizaciones de voluntariado cultural <span aria-hidden="true">→</span></a>
+            </div></div>
+          </div>
+        </li>
+        <li class="cortina" data-cortina style="--pos: 50%">
+          <img src="assets/img/tipo-deportivo.jpg" alt="" loading="lazy" width="1280" height="450">
+          <div class="cortina__panel">
+            <h3 class="cortina__h"><button type="button" class="cortina__btn" aria-expanded="false" aria-controls="tipo-deportivo">Deportivo<span class="cortina__mas" aria-hidden="true">+</span></button></h3>
+            <div class="cortina__det" id="tipo-deportivo"><div>
+              <p>Colaborar en clubes y eventos, y acercar el deporte a todas las personas.</p>
+              <a href="directorio.html?tipo=Deportivo">Encuentra organizaciones de voluntariado deportivo <span aria-hidden="true">→</span></a>
+            </div></div>
+          </div>
+        </li>
+        <li class="cortina" data-cortina style="--pos: 62%">
+          <img src="assets/img/tipo-ocio.jpg" alt="" loading="lazy" width="1280" height="450">
+          <div class="cortina__panel">
+            <h3 class="cortina__h"><button type="button" class="cortina__btn" aria-expanded="false" aria-controls="tipo-ocio">Ocio y tiempo libre<span class="cortina__mas" aria-hidden="true">+</span></button></h3>
+            <div class="cortina__det" id="tipo-ocio"><div>
+              <p>Acompañar a infancia y juventud en ocio educativo, campamentos y esplais.</p>
+              <a href="directorio.html?tipo=Ocio%20y%20tiempo%20libre">Encuentra organizaciones de voluntariado de ocio y tiempo libre <span aria-hidden="true">→</span></a>
+            </div></div>
+          </div>
+        </li>
+        <li class="cortina" data-cortina style="--pos: 50%">
+          <img src="assets/img/tipo-internacional.jpg" alt="" loading="lazy" width="1280" height="450">
+          <div class="cortina__panel">
+            <h3 class="cortina__h"><button type="button" class="cortina__btn" aria-expanded="false" aria-controls="tipo-internacional">Internacional de cooperación<span class="cortina__mas" aria-hidden="true">+</span></button></h3>
+            <div class="cortina__det" id="tipo-internacional"><div>
+              <p>Cooperación al desarrollo y comercio justo, aquí o en otros países.</p>
+              <a href="directorio.html?tipo=Internacional%20de%20cooperaci%C3%B3n">Encuentra organizaciones de voluntariado internacional <span aria-hidden="true">→</span></a>
+            </div></div>
+          </div>
+        </li>
+        <li class="cortina" data-cortina style="--pos: 62%">
+          <img src="assets/img/tipo-proteccion-civil.jpg" alt="" loading="lazy" width="1280" height="450">
+          <div class="cortina__panel">
+            <h3 class="cortina__h"><button type="button" class="cortina__btn" aria-expanded="false" aria-controls="tipo-proteccion-civil">Protección civil<span class="cortina__mas" aria-hidden="true">+</span></button></h3>
+            <div class="cortina__det" id="tipo-proteccion-civil"><div>
+              <p>Apoyar en emergencias, prevención de riesgos y atención a la población.</p>
+              <a href="directorio.html?tipo=Protecci%C3%B3n%20civil">Encuentra organizaciones de voluntariado de protección civil <span aria-hidden="true">→</span></a>
+            </div></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion seccion--rosa seccion--ajustada" aria-labelledby="ofertas-tit">
+    <div class="contenedor pila" style="--pila: 28px">
+      <div class="cabecera-seccion">
+        <div class="cabecera-seccion__titulo"><p class="lab">02 · Ofertas</p><h2 class="h2" id="ofertas-tit">Te necesitan<br><span class="it">ahora.</span></h2></div>
+        <a href="ofertas.html" class="enlace-mas">Ver todas las ofertas <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="filas">
+        <a href="ofertas.html" class="row"><span class="num">02.1</span><span class="t">[Título de la oferta]</span><span class="d">[Entidad] · [Provincia] · Social<br>Hasta [fecha]</span><span class="circ" aria-hidden="true">→</span></a>
+        <a href="ofertas.html" class="row"><span class="num">02.2</span><span class="t">[Título de la oferta]</span><span class="d">[Entidad] · Online · Educativo<br>Hasta [fecha]</span><span class="circ" aria-hidden="true">→</span></a>
+        <a href="ofertas.html" class="row"><span class="num">02.3</span><span class="t">[Título de la oferta]</span><span class="d">[Entidad] · [Provincia] · Ambiental<br>Hasta [fecha]</span><span class="circ" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" aria-labelledby="formate-tit">
+    <div class="contenedor dos-col">
+      <div class="dos-col__a">
+        <div class="cabecera-seccion__titulo"><p class="lab">03 · Fórmate</p><h2 class="h2" id="formate-tit">Aprende<br><span class="it">a tu ritmo.</span></h2></div>
+        <img class="foto-redonda" src="assets/img/hero-formate-960.jpg" alt="Dos jóvenes trabajando con portátiles en una formación" loading="lazy" width="960" height="640">
+      </div>
+      <div class="dos-col__b">
+        <div class="filas">
+          <a href="formate.html" class="row"><span class="num">03.1</span><span class="t">Voluntariado básico: «Construyamos tu voluntariado»</span><span class="d">Autoformación permanente</span><span class="circ" aria-hidden="true">→</span></a>
+          <a href="formate.html" class="row"><span class="num">03.2</span><span class="t">El ciclo de gestión de las personas voluntarias</span><span class="d">Autoformación permanente</span><span class="circ" aria-hidden="true">→</span></a>
+          <a href="formate.html" class="row"><span class="num">03.3</span><span class="t">ODS y Voluntariado</span><span class="d">Autoformación permanente</span><span class="circ" aria-hidden="true">→</span></a>
+        </div>
+        <a href="formate.html" class="enlace-mas">Ver el catálogo completo <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--rosa" style="padding-block: 96px" aria-labelledby="actualidad-tit">
+    <div class="contenedor pila" style="--pila: 40px">
+      <div class="cabecera-seccion">
+        <div class="cabecera-seccion__titulo"><p class="lab">04 · Actualidad</p><h2 class="h2" id="actualidad-tit">Lo que está<br><span class="it">pasando ahora.</span></h2></div>
+        <a href="actualidad.html" class="enlace-mas">Noticias y recursos <span aria-hidden="true">→</span></a>
+      </div>
+      <ul class="noticias" role="list">
+        <li class="noticia">
+          <h3><a class="estirado" href="#">Bruselas reúne al voluntariado europeo para impulsar la inclusión y la participación ciudadana</a></h3>
+          <p class="lab">Noticia · <time datetime="2026-10-15">15/10/2026</time></p>
+          <div class="noticia__img" aria-hidden="true"></div>
+        </li>
+        <li class="noticia">
+          <h3><a class="estirado" href="#">La Mesa del Tercer Sector de Castilla-La Mancha cumple 10 años y celebra su II Congreso</a></h3>
+          <p class="lab">Noticia · <time datetime="2026-09-17">17/09/2026</time></p>
+          <div class="noticia__img" aria-hidden="true" style="--g: 30% 70%"></div>
+        </li>
+        <li class="noticia">
+          <h3><a class="estirado" href="#">Abiertas las inscripciones a los Campos de Voluntariado Internacional 2026</a></h3>
+          <p class="lab">Noticia · <time datetime="2026-08-04">04/08/2026</time></p>
+          <div class="noticia__img" aria-hidden="true" style="--g: 60% 60%"></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion" style="padding-block: 96px" aria-labelledby="sumate-tit">
+    <div class="sumate">
+      <div>
+        <p class="lab">Voluntariado con la Fundación</p>
+        <h2 class="h2" id="sumate-tit">Súmate a nuestros <span class="it">proyectos.</span></h2>
+        <p>Acompañamiento a personas, proyectos educativos y de inclusión digital, según tus intereses y tu disponibilidad.</p>
+      </div>
+      <a href="#" class="btn btn--tinta">Inscríbete <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</main>
+
+<!-- PIE -->
+<footer class="pie">
+  <section class="pie__cta" aria-labelledby="pie-cta-tit">
+    <p>Que nadie se quede con las ganas de ayudar.</p>
+    <h2 class="pie__cta-tit" id="pie-cta-tit">¿<em>Empezamos</em>?</h2>
+    <div class="botones">
+      <a class="btn" href="6-pasos.html">Hazte voluntario/a <span aria-hidden="true">→</span></a>
+      <a class="btn2" href="para-entidades.html">Soy una entidad</a>
+    </div>
+  </section>
+  <div class="pie__caja-wrap">
+    <div class="pie__caja">
+      <div class="pie__cols">
+        <div class="pie__marca">
+          <p class="marca" aria-hidden="true">voluntariado<span>.net</span></p>
+          <p>El portal para empezar a hacer voluntariado. Una iniciativa de</p>
+          <p class="logo-fund">Fundación Conecta<b>+</b></p>
+        </div>
+        <nav class="pie__col" aria-labelledby="pie-explora">
+          <h2 class="pie__tit" id="pie-explora">Explora</h2>
+          <ul role="list">
+            <li><a href="conoce.html">Conoce el voluntariado</a></li>
+            <li><a href="6-pasos.html">Hazte voluntario/a</a></li>
+            <li><a href="formate.html">Fórmate</a></li>
+            <li><a href="actualidad.html">Actualidad y recursos</a></li>
+            <li><a href="#">Archivo del foro</a></li>
+          </ul>
+        </nav>
+        <nav class="pie__col" aria-labelledby="pie-entidades">
+          <h2 class="pie__tit" id="pie-entidades">Para entidades</h2>
+          <ul role="list">
+            <li><a href="para-entidades.html#entidad">Añade tu entidad</a></li>
+            <li><a href="para-entidades.html#oferta">Publica una oferta</a></li>
+            <li><a href="para-entidades.html#curso">Publica un curso</a></li>
+            <li><a href="para-entidades.html#preguntas">Preguntas de entidades</a></li>
+          </ul>
+        </nav>
+        <nav class="pie__col" aria-labelledby="pie-fundacion">
+          <h2 class="pie__tit" id="pie-fundacion">La fundación</h2>
+          <ul role="list">
+            <li><a href="#">Quiénes somos</a></li>
+            <li><a href="#">Contacta</a></li>
+            <li><a href="#" target="_blank" rel="noopener" class="ext">Transparencia<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+            <li><a href="#" target="_blank" rel="noopener" class="ext">Campus Virtual<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+            <li><a href="#" target="_blank" rel="noopener" class="ext">Sedes<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+          </ul>
+        </nav>
+        <form class="pie__boletin" id="boletin" novalidate aria-labelledby="pie-boletin">
+          <h2 class="pie__tit" id="pie-boletin">Boletín</h2>
+          <div class="pie__campo">
+            <label class="sr" for="boletin-email">Tu email</label>
+            <input id="boletin-email" name="email" type="email" placeholder="tu@email.com" autocomplete="email" required aria-describedby="boletin-nota boletin-msg">
+            <button type="submit"><span aria-hidden="true">→</span><span class="sr">Suscribirme</span></button>
+          </div>
+          <p class="pie__msg" id="boletin-msg" aria-live="polite"></p>
+          <p class="pie__nota" id="boletin-nota">Un correo al mes. Al suscribirte aceptas la <a href="#">política de privacidad</a>.</p>
+        </form>
+      </div>
+      <div class="pie__base">
+        <span>© 2026 Fundación Conecta+</span>
+        <nav class="pie__legal" aria-label="Legal">
+          <ul role="list">
+            <li><a href="#">Aviso legal y privacidad</a></li>
+            <li><a href="#">Cookies</a></li>
+            <li><a href="#">Configurar cookies</a></li>
+            <li><a href="#">Accesibilidad</a></li>
+            <li><a href="#" target="_blank" rel="noopener" class="ext">Canal de denuncia<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<!-- /PIE -->
+</body>
+</html>
