@@ -665,7 +665,7 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
 .subnav ul { pointer-events: none; }
 .subnav li { pointer-events: auto; }
 .subnav .pill { background: rgba(255, 255, 255, .55); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
-.subnav .pill[aria-current] { background: var(--tinta); }
+.subnav .pill[aria-current] { background: var(--lima); color: var(--tinta); border-color: var(--lima); }
 .subnav .pill:hover { border-color: var(--magenta); }
 .subnav ul { max-width: var(--ancho); margin: 0 auto; padding: 12px var(--gutter); display: flex; gap: 8px; list-style: none; overflow-x: auto; scrollbar-width: none; }
 .subnav ul::-webkit-scrollbar { display: none; }
