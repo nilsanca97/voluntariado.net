@@ -790,7 +790,7 @@
     });
   }
 
-  /* ---------- Home · carrusel de noticias ---------- */
+  /* ---------- Home · carrusel de noticias (mismo funcionamiento que el HUB) ---------- */
   function initRail() {
     var r = $('[data-rail]');
     if (!r) return;
@@ -798,29 +798,95 @@
     var barra = $('[data-rail-barra]', r);
     var ant = $('[data-rail-ant]');
     var sig = $('[data-rail-sig]');
+    var lerp = function (a, b, t) { return a + (b - a) * t; };
+    function suave() { return reducido.matches ? 'auto' : 'smooth'; }
     function paso() {
-      var item = $('.rail__item', lista);
+      var t = $('.rail__item', lista);
       var gap = parseFloat(getComputedStyle(lista).columnGap) || 0;
-      var ancho = item.getBoundingClientRect().width + gap;
-      return Math.max(ancho, Math.floor((lista.clientWidth - 48) / ancho) * ancho);
+      return t ? t.getBoundingClientRect().width + gap : 400;
     }
     function act() {
       var max = lista.scrollWidth - lista.clientWidth;
       var x = lista.scrollLeft;
       ant.disabled = x <= 2;
       sig.disabled = x >= max - 2;
-      var visible = Math.min(1, lista.clientWidth / lista.scrollWidth);
-      barra.style.setProperty('--visible', (visible * 100) + '%');
-      barra.style.setProperty('--desplaza', (max > 0 ? (x / max) * ((1 - visible) / visible) * 100 : 0) + '%');
+      // la barra mide el 20 % de la línea y la recorre entera (0 % → 400 %)
+      barra.style.transform = 'translateX(' + ((max > 0 ? x / max : 0) * 400) + '%)';
     }
-    function mover(dir) {
-      lista.scrollBy({ left: dir * paso(), behavior: reducido.matches ? 'auto' : 'smooth' });
-    }
-    ant.addEventListener('click', function () { mover(-1); });
-    sig.addEventListener('click', function () { mover(1); });
+    ant.addEventListener('click', function () { lista.scrollBy({ left: -paso(), behavior: suave() }); });
+    sig.addEventListener('click', function () { lista.scrollBy({ left: paso(), behavior: suave() }); });
     lista.addEventListener('scroll', function () { window.requestAnimationFrame(act); }, { passive: true });
     window.addEventListener('resize', act);
     act();
+
+    // Arrastre con ratón (en pantallas táctiles ya lo hace el desplazamiento nativo)
+    if (!conRaton.matches) return;
+    var abajo = false, movido = false, x0 = 0, scroll0 = 0, xPrev = 0, tPrev = 0, vel = 0, finT = null;
+    $$('img', lista).forEach(function (im) { im.draggable = false; });
+    lista.addEventListener('dragstart', function (e) { e.preventDefault(); });
+    function encajes() {
+      var primero = lista.firstElementChild.offsetLeft;
+      var max = lista.scrollWidth - lista.clientWidth;
+      return Array.prototype.map.call(lista.children, function (c) { return Math.min(c.offsetLeft - primero, max); });
+    }
+    lista.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      e.preventDefault();
+      clearTimeout(finT);
+      abajo = true; movido = false; x0 = xPrev = e.clientX; scroll0 = lista.scrollLeft; tPrev = performance.now(); vel = 0;
+      r.classList.add('rail--pulsado');
+    });
+    window.addEventListener('pointermove', function (e) {
+      if (!abajo) return;
+      var dx = e.clientX - x0, ahora = performance.now();
+      if (!movido && Math.abs(dx) > 4) { movido = true; lista.classList.add('arrastrando'); }
+      lista.scrollLeft = scroll0 - dx;
+      var dt = ahora - tPrev;
+      if (dt > 0) vel = lerp(vel, (xPrev - e.clientX) / dt, 0.4); // px/ms en el sentido del desplazamiento
+      xPrev = e.clientX; tPrev = ahora;
+    });
+    function soltar() {
+      if (!abajo) return;
+      abajo = false;
+      r.classList.remove('rail--pulsado');
+      if (performance.now() - tPrev > 80) vel = 0; // se paró antes de soltar
+      // inercia: se proyecta el movimiento y se encaja en la tarjeta más cercana a esa proyección
+      var actual = lista.scrollLeft, proy = actual + vel * 260;
+      var pts = encajes(), destino = pts[0];
+      pts.forEach(function (p) { if (Math.abs(p - proy) < Math.abs(destino - proy)) destino = p; });
+      // un tirón claro siempre avanza al menos una tarjeta en esa dirección
+      var recorrido = actual - scroll0;
+      if (Math.abs(recorrido) > 40 && Math.abs(destino - scroll0) < 2) {
+        var dir = recorrido > 0 ? 1 : -1;
+        var sigs = pts.filter(function (p) { return dir > 0 ? p > scroll0 + 2 : p < scroll0 - 2; });
+        if (sigs.length) destino = dir > 0 ? sigs[0] : sigs[sigs.length - 1];
+      }
+      lista.scrollTo({ left: destino, behavior: suave() });
+      finT = setTimeout(function () { lista.classList.remove('arrastrando'); }, 650);
+    }
+    window.addEventListener('pointerup', soltar);
+    window.addEventListener('pointercancel', soltar);
+    window.addEventListener('blur', soltar);
+    // tras arrastrar, el clic al soltar no abre la tarjeta
+    lista.addEventListener('click', function (e) { if (movido) { e.preventDefault(); e.stopPropagation(); movido = false; } }, true);
+
+    // Cursor «Arrastra» que sigue al ratón (no con movimiento reducido)
+    if (reducido.matches) return;
+    var cursor = $('.rail__cursor', r);
+    var mx = 0, my = 0, cx = 0, cy = 0, activo = false;
+    r.classList.add('rail--cursor');
+    function bucle() {
+      cx = lerp(cx, mx, 0.2); cy = lerp(cy, my, 0.2);
+      cursor.style.setProperty('--pos-cursor', 'translate3d(' + cx + 'px,' + cy + 'px,0)');
+      if (activo || Math.abs(cx - mx) > 0.5) window.requestAnimationFrame(bucle);
+    }
+    lista.addEventListener('mouseenter', function (e) {
+      mx = cx = e.clientX; my = cy = e.clientY; activo = true;
+      r.classList.add('rail--sobre');
+      window.requestAnimationFrame(bucle);
+    });
+    lista.addEventListener('mousemove', function (e) { mx = e.clientX; my = e.clientY; });
+    lista.addEventListener('mouseleave', function () { activo = false; r.classList.remove('rail--sobre'); });
   }
 
   /* ---------- Arranque ---------- */

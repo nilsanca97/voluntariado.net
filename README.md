@@ -44,7 +44,7 @@ npx serve .
 
 ## Qué se puede probar
 
-- **Home**: búsqueda rápida (lleva al directorio, a las ofertas o a los cursos con el filtro aplicado), cinta de cifras en movimiento (se para al pasar el ratón, con el foco del teclado o con su botón de pausa, y queda quieta con «reducir movimiento»), tipos de voluntariado en «cortina» y carrusel con las 7 últimas noticias (flechas, deslizar y barra de progreso).
+- **Home**: búsqueda rápida (lleva al directorio, a las ofertas o a los cursos con el filtro aplicado), cinta de cifras en movimiento (790 entidades · [n] ofertas abiertas · 13 cursos abiertos; se para al pasar el ratón, con el foco del teclado o con su botón de pausa, y queda quieta con «reducir movimiento»), tipos de voluntariado en «cortina» y carrusel con las 7 últimas noticias y una tarjeta final «Ver todas las noticias», con el funcionamiento del HUB: flechas, arrastre con ratón con inercia y encaje por tarjeta, cursor «Arrastra», deslizar con el dedo y barra de progreso.
 - **Conoce**: submenú de sección, cortinas, carrusel de 10 historias (flechas, puntos, teclado y deslizar con el dedo) y 15 preguntas frecuentes.
 - **6 pasos**: línea de metro con estaciones, foto por paso y lista desplegable sincronizadas.
 - **Directorio y Ofertas**: filtros que funcionan sobre las tarjetas de ejemplo, con recuento anunciado a lectores de pantalla. Admiten parámetros en la URL (`?tipo=Social`, `?provincia=Madrid`, `?q=…`).
