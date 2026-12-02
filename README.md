@@ -56,6 +56,12 @@ npx serve .
 
 Proceden de la biblioteca de medios de voluntariado.net (`assets/img/`, renombradas y optimizadas). Las de cabecera tienen versión de 960 y 1920 px; las de los 10 tipos de voluntariado se reutilizan en las tarjetas del directorio.
 
+## Cabecera
+
+Flotante, como la del HUB de Fundación Conecta+: transparente sobre la foto de la primera pantalla, se vuelve sólida (cristal oscuro) al bajar 40 px, se esconde al seguir bajando y vuelve a aparecer en cuanto se sube. No se esconde con el menú o el buscador abiertos, ni mientras el foco del teclado está dentro. En la Ficha de entidad (sin foto arriba) empieza ya sólida. Por debajo de 1360 px el menú pasa a desplegable.
+
+**Nota para revisiones con axe:** en la Home, axe puede marcar el texto de la cabecera transparente como «contraste insuficiente» porque calcula contra el fondo blanco de la página y no ve la foto que hay detrás. Es un falso positivo: cada primera pantalla lleva una capa oscura en la parte de arriba (70 % de opacidad, más el degradado lateral), así que incluso sobre un píxel blanco el fondo efectivo queda por debajo de `#565`, y el contraste del texto claro es de 6,9:1 o más.
+
 ## Cabecera y pie comunes
 
 La cabecera y el pie están copiados dentro de cada página (entre los comentarios `<!-- CABECERA -->` y `<!-- PIE -->`) para que Render las sirva sin build. Si cambias `partials/cabecera.html` o `partials/pie.html`, ejecuta:

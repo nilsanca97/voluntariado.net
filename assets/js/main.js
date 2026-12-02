@@ -62,14 +62,41 @@
     function cerrarBuscador(devolverFoco) {
       buscador.hidden = true;
       btnBuscar.setAttribute('aria-expanded', 'false');
+      cab.classList.remove('cab--buscando');
       if (devolverFoco) btnBuscar.focus();
     }
     btnBuscar.addEventListener('click', function () {
       var abrir = buscador.hidden;
       buscador.hidden = !abrir;
       btnBuscar.setAttribute('aria-expanded', String(abrir));
+      cab.classList.toggle('cab--buscando', abrir);
       if (abrir) { cerrarMenu(); $('input', buscador).focus(); }
     });
+
+    // Comportamiento del HUB: transparente arriba, sólida tras 40 px, se esconde al bajar (a partir de 400 px) y vuelve al subir
+    var primera = $('main > :first-child');
+    var sinFoto = !primera || !primera.classList.contains('hero');
+    var ultimaY = window.scrollY;
+    function alHacerScroll() {
+      var y = window.scrollY;
+      var d = y - ultimaY;
+      cab.classList.toggle('cab--solida', sinFoto || y > 40);
+      var ocupada = cab.classList.contains('cab--abierta') || !buscador.hidden || cab.contains(document.activeElement);
+      if (d > 0 && y > 400 && !ocupada) mostrar(false);
+      else if (d < 0 || y <= 400) mostrar(true);
+      ultimaY = y;
+    }
+    function mostrar(si) {
+      cab.classList.toggle('cab--oculta', !si);
+      document.documentElement.classList.toggle('cab-oculta', !si);
+    }
+    window.addEventListener('scroll', function () { window.requestAnimationFrame(alHacerScroll); }, { passive: true });
+    // Si se llega a la cabecera con el teclado, se muestra aunque estuviera escondida
+    cab.addEventListener('focusin', function () { mostrar(true); });
+    // primer pintado sin transición (p. ej. la Ficha empieza ya sólida)
+    cab.classList.add('cab--quieta');
+    alHacerScroll();
+    window.requestAnimationFrame(function () { window.requestAnimationFrame(function () { cab.classList.remove('cab--quieta'); }); });
 
     document.addEventListener('keydown', function (e) {
       if (e.key !== 'Escape') return;
@@ -77,7 +104,7 @@
       if (!buscador.hidden && cab.contains(document.activeElement)) cerrarBuscador(true);
     });
     // Al pasar a escritorio, el menú desplegable deja de tener sentido
-    window.matchMedia('(min-width: 1280px)').addEventListener('change', function (m) { if (m.matches) cerrarMenu(); });
+    window.matchMedia('(min-width: 1360px)').addEventListener('change', function (m) { if (m.matches) cerrarMenu(); });
   }
 
   /* ---------- Boletín del pie (solo validación en el navegador) ---------- */
