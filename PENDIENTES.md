@@ -1,0 +1,18 @@
+# Pendientes del prototipo
+
+## Fotos: 3 fotos que aún se repiten
+
+Hay que buscar 3 fotos nuevas para que no se repita ninguna imagen en el prototipo. Tienen que ser **distintas de las que ya se usan** en «Para entidades», «Fórmate» y «Conoce» (y, en general, de cualquier otra del prototipo).
+
+| Hueco | Dónde | Foto actual | Por qué hay que cambiarla |
+|---|---|---|---|
+| N4 | Actualidad · noticia «Abiertas las inscripciones a los Campos de Voluntariado…» | `assets/img/noticia-4.webp` (manos unidas) | Es la misma que la primera pantalla de Para entidades (`hero-entidades`) |
+| F1 | Home · bloque «03 · Fórmate · Aprende a tu ritmo» | `assets/img/hero-formate-960.jpg` (jóvenes con portátiles) | Es la misma que la primera pantalla de Fórmate |
+| F2 | Para entidades · columna lateral («Jóvenes voluntarios en el Foro de Juventud») | `assets/img/hero-conoce-960.jpg` (voluntarias con camisetas) | Es la misma que la primera pantalla de Conoce |
+
+Cuando estén las fotos: adjuntarlas indicando el hueco (N4, F1, F2). Las que estén en `devvoluntariado.fundacionesplai.org` hay que adjuntarlas como archivo, porque ese servidor no es accesible desde fuera.
+
+### Repeticiones que se mantienen a propósito
+
+- Las 10 fotos de los tipos de voluntariado salen en la Home y en Conoce (es el mismo bloque de «cortinas»).
+- Las tarjetas del Directorio, de la Ficha de entidad («Entidades parecidas») y de Ofertas usan la foto de su tipo como **imagen por defecto** cuando la entidad o la oferta no tiene imagen propia, tal como indican las notas de montaje.
