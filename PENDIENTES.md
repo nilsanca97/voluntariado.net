@@ -1,5 +1,9 @@
 # Pendientes del prototipo
 
+## Logo de voluntariado.net
+
+Preguntar si existe un logotipo de **voluntariado.net** (archivo SVG o PNG con fondo transparente). Ahora la cabecera lleva el logo de Fundación Conecta+ (`assets/img/logo-fundacion-conecta.png`) seguido del nombre «voluntariado.net» escrito en texto, y el pie solo lleva el nombre en texto. Cuando esté el logo, sustituirlo en `partials/cabecera.html` y `partials/pie.html` y ejecutar `python3 tools/partials.py`.
+
 ## Fotos: 3 fotos que aún se repiten
 
 Hay que buscar 3 fotos nuevas para que no se repita ninguna imagen en el prototipo. Tienen que ser **distintas de las que ya se usan** en «Para entidades», «Fórmate» y «Conoce» (y, en general, de cualquier otra del prototipo).
