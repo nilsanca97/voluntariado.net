@@ -802,8 +802,7 @@
     function suave() { return reducido.matches ? 'auto' : 'smooth'; }
     function paso() {
       var t = $('.rail__item', lista);
-      var gap = parseFloat(getComputedStyle(lista).columnGap) || 0;
-      return t ? t.getBoundingClientRect().width + gap : 400;
+      return t ? t.getBoundingClientRect().width + 24 : 400; // mismo paso que el HUB: tarjeta + 24 px
     }
     function act() {
       var max = lista.scrollWidth - lista.clientWidth;
@@ -873,19 +872,24 @@
     // Cursor «Arrastra» que sigue al ratón (no con movimiento reducido)
     if (reducido.matches) return;
     var cursor = $('.rail__cursor', r);
+    var punto = $('.rail__punto', r);
     var mx = 0, my = 0, cx = 0, cy = 0, activo = false;
     r.classList.add('rail--cursor');
     function bucle() {
-      cx = lerp(cx, mx, 0.2); cy = lerp(cy, my, 0.2);
+      cx = lerp(cx, mx, 0.16); cy = lerp(cy, my, 0.16);
       cursor.style.setProperty('--pos-cursor', 'translate3d(' + cx + 'px,' + cy + 'px,0)');
       if (activo || Math.abs(cx - mx) > 0.5) window.requestAnimationFrame(bucle);
     }
     lista.addEventListener('mouseenter', function (e) {
       mx = cx = e.clientX; my = cy = e.clientY; activo = true;
+      punto.style.setProperty('--pos-punto', 'translate3d(' + mx + 'px,' + my + 'px,0)');
       r.classList.add('rail--sobre');
       window.requestAnimationFrame(bucle);
     });
-    lista.addEventListener('mousemove', function (e) { mx = e.clientX; my = e.clientY; });
+    lista.addEventListener('mousemove', function (e) {
+      mx = e.clientX; my = e.clientY;
+      punto.style.setProperty('--pos-punto', 'translate3d(' + mx + 'px,' + my + 'px,0)');
+    });
     lista.addEventListener('mouseleave', function () { activo = false; r.classList.remove('rail--sobre'); });
   }
 

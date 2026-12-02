@@ -550,17 +550,16 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
 /* Barra de progreso: 20 % de ancho que recorre la línea */
 .rail__progreso { position: relative; height: 1px; margin: 36px var(--borde) 0; background: rgba(29, 20, 27, .2); }
 .rail__progreso i { position: absolute; left: 0; top: -1px; height: 3px; width: 20%; border-radius: 3px; background: var(--magenta); transition: transform .3s cubic-bezier(.16, 1, .3, 1); }
-/* Cursor «Arrastra» que sigue al ratón sobre el carrusel (solo ratón y sin movimiento reducido) */
+/* Cursor «Arrastra» como en el HUB: círculo de 96 px que sigue al ratón con retardo y punto de 6 px que lo sigue sin retardo
+   (solo con ratón y sin movimiento reducido) */
+.rail__cursor, .rail__punto { position: fixed; left: 0; top: 0; z-index: 250; pointer-events: none; border-radius: 50%; opacity: 0; transition: opacity .3s; }
 .rail__cursor {
-  position: fixed; left: 0; top: 0; z-index: 30; width: 88px; height: 88px; margin: -44px 0 0 -44px; border-radius: 99px;
-  background: var(--magenta); color: var(--blanco); display: flex; align-items: center; justify-content: center;
-  font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; pointer-events: none;
-  opacity: 0; transform: scale(.4); transition: opacity .25s ease, transform .25s ease;
+  width: 96px; height: 96px; margin: -48px 0 0 -48px; background: var(--lima); color: var(--tinta);
+  display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+  transform: var(--pos-cursor);
 }
-.rail--cursor .rail__lista, .rail--cursor .rail__lista * { cursor: none; }
-.rail--cursor.rail--sobre .rail__cursor { opacity: 1; transform: var(--pos-cursor) scale(1); }
-.rail--cursor .rail__cursor { transform: var(--pos-cursor) scale(.4); }
-.rail--cursor.rail--sobre .rail__lista.arrastrando ~ .rail__cursor, .rail--cursor.rail--sobre.rail--pulsado .rail__cursor { transform: var(--pos-cursor) scale(.8); }
+.rail__punto { width: 6px; height: 6px; margin: -3px 0 0 -3px; background: var(--magenta); transform: var(--pos-punto); }
+.rail--sobre .rail__cursor, .rail--sobre .rail__punto { opacity: 1; }
 @media (max-width: 699px) {
   .rail__item { flex-basis: 84vw; }
   .rail__img, .rail__todas { aspect-ratio: 4 / 3; }
