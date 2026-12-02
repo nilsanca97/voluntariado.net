@@ -52,7 +52,11 @@
       var abrir = btnMenu.getAttribute('aria-expanded') !== 'true';
       cab.classList.toggle('cab--abierta', abrir);
       btnMenu.setAttribute('aria-expanded', String(abrir));
-      if (abrir) cerrarBuscador();
+      if (abrir) {
+        cerrarBuscador();
+        // los enlaces del menú van antes del botón en el código: llevamos el foco al primero
+        $('#menu-principal a').focus();
+      }
     });
 
     function cerrarBuscador(devolverFoco) {

@@ -212,6 +212,9 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
 .nav-principal a[aria-current] { color: var(--magenta-oscuro); font-weight: 600; }
 .nav-principal a[aria-current]::after { content: ""; position: absolute; left: 0; right: 0; bottom: 8px; height: 2px; border-radius: 2px; background: var(--magenta-oscuro); }
 .nav-principal__extra { display: none; }
+/* Menú pegado a la derecha: … Contacta · buscador · bloque de entidades */
+.nav-principal { margin-left: auto; }
+.cab__acciones { gap: 12px; }
 
 .cab__acciones { display: flex; align-items: center; gap: 8px; }
 .btn-icono {
