@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Directorio de entidades · Voluntariado.net</title>
+<meta name="description" content="790 entidades de voluntariado. Filtra por tipo y provincia, o busca por nombre.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0D0A0D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300..800;1,300..700&amp;display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23CE0BA5'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23C4F21D'/%3E%3C/svg%3E">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body data-seccion="hazte">
+<!-- CABECERA -->
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cab" id="cabecera">
+  <div class="cab__top">
+    <nav class="cab__eco" aria-label="Ecosistema Conecta+">
+      <span class="cab__eco-tit" aria-hidden="true">Ecosistema</span>
+      <ul role="list">
+        <li><a href="#" target="_blank" rel="noopener" class="ext">Fundación Conecta+<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a href="#" target="_blank" rel="noopener" class="ext">Gestión Tercer Sector<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a href="#" target="_blank" rel="noopener" class="ext">Conecta IA<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+      </ul>
+    </nav>
+    <a class="cab__entidades" href="para-entidades.html"><span class="punto-lima" aria-hidden="true"></span>¿Eres una entidad? Publica aquí</a>
+  </div>
+  <div class="cab__barra">
+    <a class="logo" href="index.html">
+      <span class="logo__fund">Fundación Conecta<b>+</b><span class="sr">:</span></span>
+      <span class="logo__sep" aria-hidden="true"></span>
+      <span class="logo__nombre">voluntariado<span>.net</span><span class="sr">, inicio</span></span>
+    </a>
+    <nav class="nav-principal" id="menu-principal" aria-label="Principal">
+      <ul role="list">
+        <li><a href="conoce.html">Conoce el voluntariado</a></li>
+        <li><a href="6-pasos.html" aria-current="true">Hazte voluntario/a</a></li>
+        <li><a href="formate.html">Fórmate</a></li>
+        <li><a href="actualidad.html">Actualidad y recursos</a></li>
+        <li><a href="#">Contacta</a></li>
+      </ul>
+      <div class="nav-principal__extra">
+        <p>Ecosistema Conecta+</p>
+        <ul role="list">
+          <li><a href="#" target="_blank" rel="noopener" class="ext">Fundación Conecta+<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+          <li><a href="#" target="_blank" rel="noopener" class="ext">Gestión Tercer Sector<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+          <li><a href="#" target="_blank" rel="noopener" class="ext">Conecta IA<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="cab__acciones">
+      <button type="button" class="btn-icono" id="btn-buscar" aria-expanded="false" aria-controls="buscador">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+        <span class="sr">Buscar</span>
+      </button>
+      <a class="btn cab__cta" href="6-pasos.html">Hazte voluntario/a <span aria-hidden="true">→</span></a>
+      <button type="button" class="btn-icono btn-menu" id="btn-menu" aria-expanded="false" aria-controls="menu-principal">
+        <svg class="ico-abrir" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        <svg class="ico-cerrar" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+        <span class="sr">Menú</span>
+      </button>
+    </div>
+  </div>
+  <div class="buscador" id="buscador" hidden>
+    <form action="directorio.html" method="get" role="search" aria-label="Buscar en voluntariado.net">
+      <label class="sr" for="q-global">Buscar entidades por nombre</label>
+      <input id="q-global" name="q" type="search" placeholder="Busca una entidad por nombre…" autocomplete="off">
+      <button type="submit" class="btn">Buscar <span aria-hidden="true">→</span></button>
+    </form>
+  </div>
+</header>
+<!-- /CABECERA -->
+
+<main id="contenido" tabindex="-1">
+  <section class="hero" style="--hero-min: 440px; --hero-pos: center 35%">
+    <img class="hero__img" src="assets/img/hero-directorio-1920.jpg" srcset="assets/img/hero-directorio-960.jpg 960w, assets/img/hero-directorio-1920.jpg 1920w" sizes="100vw" alt="" fetchpriority="high">
+    <div class="hero__in">
+      <div class="hero__txt">
+        <a class="hero__volver" href="index.html"><span aria-hidden="true">←</span> Volver a inicio</a>
+        <nav class="hero__miga" aria-label="Ruta de navegación"><ol><li><a href="index.html">Inicio</a></li><li><a href="6-pasos.html">Hazte voluntario/a</a></li><li><span aria-current="page">Directorio de entidades</span></li></ol></nav>
+        <h1>Directorio<br><em>de entidades.</em></h1>
+        <p class="hero__lead">790 entidades de voluntariado. Filtra por tipo y provincia, o busca por nombre.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--rosa" style="padding: 56px var(--gutter) 88px" aria-labelledby="dir-tit">
+    <div class="contenedor pila" style="--pila: 28px" data-directorio>
+      <h2 class="sr" id="dir-tit">Busca entre las entidades</h2>
+      <form class="filtros" role="search" aria-label="Filtros del directorio" data-filtros>
+        <label class="fl fl--ancho">Buscar por nombre<input type="search" class="in" name="q" placeholder="Nombre de la entidad" autocomplete="off"></label>
+        <label class="fl">Dónde actúa<select class="sel" name="donde"><option value="">Toda España y fuera</option><option value="estatal">Solo ámbito estatal (toda España)</option><optgroup label="Andalucía"><option>Almería</option><option>Cádiz</option><option>Córdoba</option><option>Granada</option><option>Huelva</option><option>Jaén</option><option>Málaga</option><option>Sevilla</option></optgroup><optgroup label="Aragón"><option>Huesca</option><option>Teruel</option><option>Zaragoza</option></optgroup><optgroup label="Asturias"><option>Asturias</option></optgroup><optgroup label="Canarias"><option>Las Palmas</option><option>Santa Cruz de Tenerife</option></optgroup><optgroup label="Cantabria"><option>Cantabria</option></optgroup><optgroup label="Castilla y León"><option>Ávila</option><option>Burgos</option><option>León</option><option>Palencia</option><option>Salamanca</option><option>Segovia</option><option>Soria</option><option>Valladolid</option><option>Zamora</option></optgroup><optgroup label="Castilla-La Mancha"><option>Albacete</option><option>Ciudad Real</option><option>Cuenca</option><option>Guadalajara</option><option>Toledo</option></optgroup><optgroup label="Cataluña"><option>Barcelona</option><option>Girona</option><option>Lleida</option><option>Tarragona</option></optgroup><optgroup label="Ceuta"><option>Ceuta</option></optgroup><optgroup label="Comunidad de Madrid"><option>Madrid</option></optgroup><optgroup label="Comunidad Foral de Navarra"><option>Navarra</option></optgroup><optgroup label="Comunitat Valenciana"><option>Alicante</option><option>Castellón</option><option>Valencia</option></optgroup><optgroup label="Extremadura"><option>Badajoz</option><option>Cáceres</option></optgroup><optgroup label="Galicia"><option>A Coruña</option><option>Lugo</option><option>Ourense</option><option>Pontevedra</option></optgroup><optgroup label="Illes Balears"><option>Illes Balears</option></optgroup><optgroup label="La Rioja"><option>La Rioja</option></optgroup><optgroup label="Melilla"><option>Melilla</option></optgroup><optgroup label="País Vasco"><option>Álava</option><option>Bizkaia</option><option>Gipuzkoa</option></optgroup><optgroup label="Región de Murcia"><option>Murcia</option></optgroup><optgroup label="Fuera de España"><option value="fuera:">Cualquier país</option><option value="fuera:África">África</option><option value="fuera:América Latina y Caribe">América Latina y Caribe</option><option value="fuera:Asia">Asia</option><option value="fuera:Europa">Europa</option><option value="fuera:Oriente Medio">Oriente Medio</option><option value="fuera:Norteamérica">Norteamérica</option><option value="fuera:Oceanía">Oceanía</option></optgroup></select></label>
+        <label class="casilla casilla--fuerte"><input type="checkbox" name="ofertas"> Solo con ofertas abiertas</label>
+        <label class="casilla casilla--fuerte"><input type="checkbox" name="online"> Ofrece voluntariado online</label>
+      </form>
+      <div class="grupo-pills--tit" role="group" aria-labelledby="tipo-leyenda">
+        <p class="grupo-pills__leyenda" id="tipo-leyenda">Tipo de voluntariado</p>
+        <ul class="grupo-pills grupo-pills--scroll" role="list"><li><button type="button" class="pill" data-tipo="Todos" aria-pressed="true">Todos</button></li><li><button type="button" class="pill" data-tipo="Social" aria-pressed="false">Social</button></li><li><button type="button" class="pill" data-tipo="Ambiental" aria-pressed="false">Ambiental</button></li><li><button type="button" class="pill" data-tipo="Educativo" aria-pressed="false">Educativo</button></li><li><button type="button" class="pill" data-tipo="Socio-sanitario" aria-pressed="false">Socio-sanitario</button></li><li><button type="button" class="pill" data-tipo="Comunitario" aria-pressed="false">Comunitario</button></li><li><button type="button" class="pill" data-tipo="Cultural" aria-pressed="false">Cultural</button></li><li><button type="button" class="pill" data-tipo="Deportivo" aria-pressed="false">Deportivo</button></li><li><button type="button" class="pill" data-tipo="Ocio y tiempo libre" aria-pressed="false">Ocio y tiempo libre</button></li><li><button type="button" class="pill" data-tipo="Internacional de cooperación" aria-pressed="false">Internacional de cooperación</button></li><li><button type="button" class="pill" data-tipo="Protección civil" aria-pressed="false">Protección civil</button></li></ul>
+      </div>
+      <div class="causa" data-causa-zona>
+        <label for="f-causa">Afina por causa o colectivo <span class="opcional">(opcional)</span></label>
+        <select id="f-causa" class="sel" name="causa"></select>
+      </div>
+      <div class="barra-resultados">
+        <p class="recuento" aria-live="polite" data-recuento>Mostrando <strong>1–9</strong> de <strong>790</strong> entidades</p>
+        <label class="ordenar">Ordenar<select class="sel"><option>A–Z</option><option>Con ofertas primero</option><option>Actualizadas recientemente</option></select></label>
+      </div>
+      <ul class="tarjetas" role="list" data-lista>
+        <li class="tarjeta" data-tipo="Social" data-causa="Infancia, juventud y familia" data-ambito="provincia" data-ofertas="2" data-online="0">
+          <h3 class="tarjeta__tit"><a class="estirado" href="ficha-entidad.html">[Nombre de la entidad]</a></h3>
+          <p class="meta tarjeta__meta">[Provincia] · <span class="tarjeta__ok">2 ofertas abiertas</span></p>
+          <div class="tarjeta__img">
+            <img src="assets/img/tipo-social.jpg" alt="" loading="lazy" style="--pos: 62% center">
+            <span class="chip"><span class="sr">Tipo de voluntariado: </span>Social</span>
+            <span class="sello-ver" aria-hidden="true">Ver ficha <span>→</span></span>
+            <span class="logo-hueco tarjeta__logo" aria-hidden="true">LOGO</span>
+          </div>
+        </li>
+        <li class="tarjeta" data-tipo="Ambiental" data-causa="" data-ambito="estatal" data-ofertas="0" data-online="1">
+          <h3 class="tarjeta__tit"><a class="estirado" href="ficha-entidad.html">[Nombre de la entidad]</a></h3>
+          <p class="meta tarjeta__meta">Toda España · Sin ofertas ahora</p>
+          <div class="tarjeta__img">
+            <img src="assets/img/tipo-ambiental.jpg" alt="" loading="lazy" style="--pos: 55% center">
+            <span class="chip"><span class="sr">Tipo de voluntariado: </span>Ambiental</span>
+            <span class="sello-ver" aria-hidden="true">Ver ficha <span>→</span></span>
+            <span class="logo-hueco tarjeta__logo" aria-hidden="true">LOGO</span>
+          </div>
+        </li>
+        <li class="tarjeta" data-tipo="Educativo" data-causa="" data-ambito="provincia" data-ofertas="1" data-online="0">
+          <h3 class="tarjeta__tit"><a class="estirado" href="ficha-entidad.html">[Nombre de la entidad]</a></h3>
+          <p class="meta tarjeta__meta">[Provincia] · <span class="tarjeta__ok">1 oferta abierta</span></p>
+          <div class="tarjeta__img">
+            <img src="assets/img/tipo-educativo.jpg" alt="" loading="lazy" style="--pos: 18% center">
+            <span class="chip"><span class="sr">Tipo de voluntariado: </span>Educativo</span>
+            <span class="sello-ver" aria-hidden="true">Ver ficha <span>→</span></span>
+            <span class="logo-hueco tarjeta__logo" aria-hidden="true">LOGO</span>
+          </div>
+        </li>
+        <li class="tarjeta" data-tipo="Socio-sanitario" data-causa="Salud" data-ambito="provincia" data-ofertas="0" data-online="0">
+          <h3 class="tarjeta__tit"><a class="estirado" href="ficha-entidad.html">[Nombre de la entidad]</a></h3>
+          <p class="meta tarjeta__meta">[Provincia] · Sin ofertas ahora</p>
+          <div class="tarjeta__img">
+            <img src="assets/img/tipo-sociosanitario.jpg" alt="" loading="lazy" style="--pos: 46% center">
+            <span class="chip"><span class="sr">Tipo de voluntariado: </span>Socio-sanitario</span>
+            <span class="sello-ver" aria-hidden="true">Ver ficha <span>→</span></span>
+            <span class="logo-hueco tarjeta__logo" aria-hidden="true">LOGO</span>
+          </div>
+        </li>
+        <li class="tarjeta" data-tipo="Cultural" data-causa="" data-ambito="provincia" data-ofertas="3" data-online="1">
+          <h3 class="tarjeta__tit"><a class="estirado" href="ficha-entidad.html">[Nombre de la entidad]</a></h3>
+          <p class="meta tarjeta__meta">[Provincia] · <span class="tarjeta__ok">3 ofertas abiertas</span></p>
+          <div class="tarjeta__img">
+            <img src="assets/img/tipo-cultural.jpg" alt="" loading="lazy" style="--pos: 48% center">
+            <span class="chip"><span class="sr">Tipo de voluntariado: </span>Cultural</span>
+            <span class="sello-ver" aria-hidden="true">Ver ficha <span>→</span></span>
+            <span class="logo-hueco tarjeta__logo" aria-hidden="true">LOGO</span>
+          </div>
+        </li>
+        <li class="tarjeta" data-tipo="Ocio y tiempo libre" data-causa="" data-ambito="provincia" data-ofertas="0" data-online="0">
+          <h3 class="tarjeta__tit"><a class="estirado" href="ficha-entidad.html">[Nombre de la entidad]</a></h3>
+          <p class="meta tarjeta__meta">[Provincia] · Sin ofertas ahora</p>
+          <div class="tarjeta__img">
+            <img src="assets/img/tipo-ocio.jpg" alt="" loading="lazy" style="--pos: 62% center">
+            <span class="chip"><span class="sr">Tipo de voluntariado: </span>Ocio y tiempo libre</span>
+            <span class="sello-ver" aria-hidden="true">Ver ficha <span>→</span></span>
+            <span class="logo-hueco tarjeta__logo" aria-hidden="true">LOGO</span>
+          </div>
+        </li>
+        <li class="tarjeta" data-tipo="Internacional de cooperación" data-causa="Cooperación al desarrollo" data-ambito="fuera" data-ofertas="1" data-online="1">
+          <h3 class="tarjeta__tit"><a class="estirado" href="ficha-entidad.html">[Nombre de la entidad]</a></h3>
+          <p class="meta tarjeta__meta">[Provincia] · [País] · <span class="tarjeta__ok">1 oferta abierta</span></p>
+          <div class="tarjeta__img">
+            <img src="assets/img/tipo-internacional.jpg" alt="" loading="lazy" style="--pos: 50% center">
+            <span class="chip"><span class="sr">Tipo de voluntariado: </span>Internacional de cooperación</span>
+            <span class="sello-ver" aria-hidden="true">Ver ficha <span>→</span></span>
+            <span class="logo-hueco tarjeta__logo" aria-hidden="true">LOGO</span>
+          </div>
+        </li>
+        <li class="tarjeta" data-tipo="Comunitario" data-causa="" data-ambito="provincia" data-ofertas="0" data-online="0">
+          <h3 class="tarjeta__tit"><a class="estirado" href="ficha-entidad.html">[Nombre de la entidad]</a></h3>
+          <p class="meta tarjeta__meta">[Provincia] · Sin ofertas ahora</p>
+          <div class="tarjeta__img">
+            <img src="assets/img/tipo-comunitario.jpg" alt="" loading="lazy" style="--pos: 40% center">
+            <span class="chip"><span class="sr">Tipo de voluntariado: </span>Comunitario</span>
+            <span class="sello-ver" aria-hidden="true">Ver ficha <span>→</span></span>
+            <span class="logo-hueco tarjeta__logo" aria-hidden="true">LOGO</span>
+          </div>
+        </li>
+        <li class="tarjeta" data-tipo="Deportivo" data-causa="" data-ambito="provincia" data-ofertas="0" data-online="0">
+          <h3 class="tarjeta__tit"><a class="estirado" href="ficha-entidad.html">[Nombre de la entidad]</a></h3>
+          <p class="meta tarjeta__meta">[Provincia] · Sin ofertas ahora</p>
+          <div class="tarjeta__img">
+            <img src="assets/img/tipo-deportivo.jpg" alt="" loading="lazy" style="--pos: 50% center">
+            <span class="chip"><span class="sr">Tipo de voluntariado: </span>Deportivo</span>
+            <span class="sello-ver" aria-hidden="true">Ver ficha <span>→</span></span>
+            <span class="logo-hueco tarjeta__logo" aria-hidden="true">LOGO</span>
+          </div>
+        </li>
+      </ul>
+      <p class="vacio" data-vacio hidden>No hay entidades con estos filtros. Prueba a quitar alguno.</p>
+      <nav class="paginacion" aria-label="Paginación">
+        <ul role="list">
+          <li><a href="#" class="pill" aria-current="page"><span class="sr">Página </span>1</a></li>
+          <li><a href="#" class="pill"><span class="sr">Página </span>2</a></li>
+          <li><a href="#" class="pill"><span class="sr">Página </span>3</a></li>
+          <li><span class="pill pill--sin" aria-hidden="true">…</span></li>
+          <li><a href="#" class="pill">Siguiente <span aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </section>
+
+  <section class="cierre" aria-label="¿No encuentras tu entidad?">
+    <div class="contenedor">
+      <h2 class="h2">¿No encuentras <span class="it">tu entidad?</span></h2>
+      <a href="para-entidades.html#entidad" class="btn">Añádela al directorio <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</main>
+
+<!-- PIE -->
+<footer class="pie">
+  <section class="pie__cta" aria-labelledby="pie-cta-tit">
+    <p>Que nadie se quede con las ganas de ayudar.</p>
+    <h2 class="pie__cta-tit" id="pie-cta-tit">¿<em>Empezamos</em>?</h2>
+    <div class="botones">
+      <a class="btn" href="6-pasos.html">Hazte voluntario/a <span aria-hidden="true">→</span></a>
+      <a class="btn2" href="para-entidades.html">Soy una entidad</a>
+    </div>
+  </section>
+  <div class="pie__caja-wrap">
+    <div class="pie__caja">
+      <div class="pie__cols">
+        <div class="pie__marca">
+          <p class="marca" aria-hidden="true">voluntariado<span>.net</span></p>
+          <p>El portal para empezar a hacer voluntariado. Una iniciativa de</p>
+          <p class="logo-fund">Fundación Conecta<b>+</b></p>
+        </div>
+        <nav class="pie__col" aria-labelledby="pie-explora">
+          <h2 class="pie__tit" id="pie-explora">Explora</h2>
+          <ul role="list">
+            <li><a href="conoce.html">Conoce el voluntariado</a></li>
+            <li><a href="6-pasos.html">Hazte voluntario/a</a></li>
+            <li><a href="formate.html">Fórmate</a></li>
+            <li><a href="actualidad.html">Actualidad y recursos</a></li>
+            <li><a href="#">Archivo del foro</a></li>
+          </ul>
+        </nav>
+        <nav class="pie__col" aria-labelledby="pie-entidades">
+          <h2 class="pie__tit" id="pie-entidades">Para entidades</h2>
+          <ul role="list">
+            <li><a href="para-entidades.html#entidad">Añade tu entidad</a></li>
+            <li><a href="para-entidades.html#oferta">Publica una oferta</a></li>
+            <li><a href="para-entidades.html#curso">Publica un curso</a></li>
+            <li><a href="para-entidades.html#preguntas">Preguntas de entidades</a></li>
+          </ul>
+        </nav>
+        <nav class="pie__col" aria-labelledby="pie-fundacion">
+          <h2 class="pie__tit" id="pie-fundacion">La fundación</h2>
+          <ul role="list">
+            <li><a href="#">Quiénes somos</a></li>
+            <li><a href="#">Contacta</a></li>
+            <li><a href="#" target="_blank" rel="noopener" class="ext">Transparencia<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+            <li><a href="#" target="_blank" rel="noopener" class="ext">Campus Virtual<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+            <li><a href="#" target="_blank" rel="noopener" class="ext">Sedes<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+          </ul>
+        </nav>
+        <form class="pie__boletin" id="boletin" novalidate aria-labelledby="pie-boletin">
+          <h2 class="pie__tit" id="pie-boletin">Boletín</h2>
+          <div class="pie__campo">
+            <label class="sr" for="boletin-email">Tu email</label>
+            <input id="boletin-email" name="email" type="email" placeholder="tu@email.com" autocomplete="email" required aria-describedby="boletin-nota boletin-msg">
+            <button type="submit"><span aria-hidden="true">→</span><span class="sr">Suscribirme</span></button>
+          </div>
+          <p class="pie__msg" id="boletin-msg" aria-live="polite"></p>
+          <p class="pie__nota" id="boletin-nota">Un correo al mes. Al suscribirte aceptas la <a href="#">política de privacidad</a>.</p>
+        </form>
+      </div>
+      <div class="pie__base">
+        <span>© 2026 Fundación Conecta+</span>
+        <nav class="pie__legal" aria-label="Legal">
+          <ul role="list">
+            <li><a href="#">Aviso legal y privacidad</a></li>
+            <li><a href="#">Cookies</a></li>
+            <li><a href="#">Configurar cookies</a></li>
+            <li><a href="#">Accesibilidad</a></li>
+            <li><a href="#" target="_blank" rel="noopener" class="ext">Canal de denuncia<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<!-- /PIE -->
+</body>
+</html>

@@ -42,6 +42,20 @@ Con Node:
 npx serve .
 ```
 
+## Qué se puede probar
+
+- **Home**: búsqueda rápida (lleva al directorio, a las ofertas o a los cursos con el filtro aplicado) y tipos de voluntariado en «cortina».
+- **Conoce**: submenú de sección, cortinas, carrusel de 10 historias (flechas, puntos, teclado y deslizar con el dedo) y 15 preguntas frecuentes.
+- **6 pasos**: línea de metro con estaciones, foto por paso y lista desplegable sincronizadas.
+- **Directorio y Ofertas**: filtros que funcionan sobre las tarjetas de ejemplo, con recuento anunciado a lectores de pantalla. Admiten parámetros en la URL (`?tipo=Social`, `?provincia=Madrid`, `?q=…`).
+- **Fórmate**: filtro Tema (solo temas con cursos), «Solo cursos cortos» y «Ver más cursos». Las pestañas «Todos / Autoformación permanente / Con fechas» solo aparecen si hay cursos de los dos tipos; con los datos del mockup no los hay, así que para verlas abre `formate.html?demo=permanentes`.
+- **Para entidades**: 3 pestañas (también por URL: `#entidad`, `#oferta`, `#curso`) con formularios que se validan en el navegador y no envían nada.
+- **Actualidad**: filtro Todo / Noticias / Biblioteca y Tema. En móvil, con «Todo» aparece la franja «📚 Biblioteca · 33 recursos →», que activa el filtro Biblioteca.
+
+## Fotos
+
+Proceden de la biblioteca de medios de voluntariado.net (`assets/img/`, renombradas y optimizadas). Las de cabecera tienen versión de 960 y 1920 px; las de los 10 tipos de voluntariado se reutilizan en las tarjetas del directorio.
+
 ## Cabecera y pie comunes
 
 La cabecera y el pie están copiados dentro de cada página (entre los comentarios `<!-- CABECERA -->` y `<!-- PIE -->`) para que Render las sirva sin build. Si cambias `partials/cabecera.html` o `partials/pie.html`, ejecuta:

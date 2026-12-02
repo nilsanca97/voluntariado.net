@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fórmate · Catálogo de cursos · Voluntariado.net</title>
+<meta name="description" content="Cursos gratuitos para personas voluntarias y para quien gestiona voluntariado en una entidad.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0D0A0D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300..800;1,300..700&amp;display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23CE0BA5'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23C4F21D'/%3E%3C/svg%3E">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body data-seccion="formate">
+<!-- CABECERA -->
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cab" id="cabecera">
+  <div class="cab__top">
+    <nav class="cab__eco" aria-label="Ecosistema Conecta+">
+      <span class="cab__eco-tit" aria-hidden="true">Ecosistema</span>
+      <ul role="list">
+        <li><a href="#" target="_blank" rel="noopener" class="ext">Fundación Conecta+<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a href="#" target="_blank" rel="noopener" class="ext">Gestión Tercer Sector<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a href="#" target="_blank" rel="noopener" class="ext">Conecta IA<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+      </ul>
+    </nav>
+    <a class="cab__entidades" href="para-entidades.html"><span class="punto-lima" aria-hidden="true"></span>¿Eres una entidad? Publica aquí</a>
+  </div>
+  <div class="cab__barra">
+    <a class="logo" href="index.html">
+      <span class="logo__fund">Fundación Conecta<b>+</b><span class="sr">:</span></span>
+      <span class="logo__sep" aria-hidden="true"></span>
+      <span class="logo__nombre">voluntariado<span>.net</span><span class="sr">, inicio</span></span>
+    </a>
+    <nav class="nav-principal" id="menu-principal" aria-label="Principal">
+      <ul role="list">
+        <li><a href="conoce.html">Conoce el voluntariado</a></li>
+        <li><a href="6-pasos.html">Hazte voluntario/a</a></li>
+        <li><a href="formate.html" aria-current="page">Fórmate</a></li>
+        <li><a href="actualidad.html">Actualidad y recursos</a></li>
+        <li><a href="#">Contacta</a></li>
+      </ul>
+      <div class="nav-principal__extra">
+        <p>Ecosistema Conecta+</p>
+        <ul role="list">
+          <li><a href="#" target="_blank" rel="noopener" class="ext">Fundación Conecta+<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+          <li><a href="#" target="_blank" rel="noopener" class="ext">Gestión Tercer Sector<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+          <li><a href="#" target="_blank" rel="noopener" class="ext">Conecta IA<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="cab__acciones">
+      <button type="button" class="btn-icono" id="btn-buscar" aria-expanded="false" aria-controls="buscador">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+        <span class="sr">Buscar</span>
+      </button>
+      <a class="btn cab__cta" href="6-pasos.html">Hazte voluntario/a <span aria-hidden="true">→</span></a>
+      <button type="button" class="btn-icono btn-menu" id="btn-menu" aria-expanded="false" aria-controls="menu-principal">
+        <svg class="ico-abrir" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        <svg class="ico-cerrar" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+        <span class="sr">Menú</span>
+      </button>
+    </div>
+  </div>
+  <div class="buscador" id="buscador" hidden>
+    <form action="directorio.html" method="get" role="search" aria-label="Buscar en voluntariado.net">
+      <label class="sr" for="q-global">Buscar entidades por nombre</label>
+      <input id="q-global" name="q" type="search" placeholder="Busca una entidad por nombre…" autocomplete="off">
+      <button type="submit" class="btn">Buscar <span aria-hidden="true">→</span></button>
+    </form>
+  </div>
+</header>
+<!-- /CABECERA -->
+
+<main id="contenido" tabindex="-1">
+  <section class="hero" style="--hero-min: 460px; --hero-pos: center 35%">
+    <img class="hero__img" src="assets/img/hero-formate-1920.jpg" srcset="assets/img/hero-formate-960.jpg 960w, assets/img/hero-formate-1920.jpg 1920w" sizes="100vw" alt="" fetchpriority="high">
+    <div class="hero__in">
+      <div class="hero__txt">
+        <a class="hero__volver" href="index.html"><span aria-hidden="true">←</span> Volver a inicio</a>
+        <nav class="hero__miga" aria-label="Ruta de navegación"><ol><li><a href="index.html">Inicio</a></li><li><span aria-current="page">Fórmate</span></li></ol></nav>
+        <h1>Aprende<br><em>a tu ritmo.</em></h1>
+        <p class="hero__lead">Cursos gratuitos para personas voluntarias y para quien gestiona voluntariado en una entidad. Solo ves cursos abiertos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--rosa" style="padding: 56px var(--gutter) 88px" aria-labelledby="cat-tit">
+    <div class="contenedor pila" style="--pila: 28px" data-formate>
+      <h2 class="sr" id="cat-tit">Catálogo de cursos</h2>
+      <div class="formate-barra">
+        <div role="tablist" aria-label="Tipo de curso" class="grupo-pills" data-pestanas hidden>
+          <button type="button" role="tab" class="pill" aria-selected="true" aria-controls="lista-cursos" data-clase="Todos">Todos</button>
+          <button type="button" role="tab" class="pill" aria-selected="false" aria-controls="lista-cursos" data-clase="permanente" tabindex="-1">Autoformación permanente</button>
+          <button type="button" role="tab" class="pill" aria-selected="false" aria-controls="lista-cursos" data-clase="fechas" tabindex="-1">Con fechas</button>
+        </div>
+        <div class="formate-barra__filtros">
+          <label class="fl">Tema<select class="sel" name="tema" data-tema></select></label>
+          <label class="casilla casilla--fuerte casilla--caja"><input type="checkbox" data-micro> Solo cursos cortos</label>
+        </div>
+      </div>
+      <p class="recuento" aria-live="polite" data-recuento>Se muestran 8 de 16 cursos</p>
+      <ul class="billetes" role="list" id="lista-cursos" data-lista>
+        <li class="billete" data-tema="Social" data-micro="0" data-clase="fechas" data-demo-perm="0">
+          <div class="billete__cuerpo">
+            
+            <h3><a href="#" class="estirado">Ciclo formativo 54 – TICTAC capacitación digital</a></h3>
+            <p class="billete__res">Capacita a profesionales, docentes y dinamizadores que acompañan a personas con discapacidad cognitiva para fomentar su autonomía digital.</p>
+            <div class="billete__org"><a href="ficha-entidad.html" class="orgl"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad del directorio]</span></span><span class="orgl__fl" aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>[dd mmm]</dd></div><div><dt>Llegada</dt><dd>[dd mmm]</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Gestión de entidades" data-micro="0" data-clase="fechas" data-demo-perm="0">
+          <div class="billete__cuerpo">
+            
+            <h3><a href="#" class="estirado">Ciclo formativo 54 – Diseño y gestión del voluntariado online en las ONG</a></h3>
+            <p class="billete__res">Aprende a diseñar y gestionar programas de voluntariado a distancia, de forma práctica y ajustada a la normativa.</p>
+            <div class="billete__org"><a href="#" class="orgl" target="_blank" rel="noopener"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad sin ficha]</span></span><span class="orgl__fl" aria-hidden="true">↗</span><span class="sr"> (se abre en una pestaña nueva)</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>[dd mmm]</dd></div><div><dt>Llegada</dt><dd>[dd mmm]</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Social" data-micro="0" data-clase="fechas" data-demo-perm="0">
+          <div class="billete__cuerpo">
+            
+            <h3><a href="#" class="estirado">Ciclo formativo 54 – Intervención con familias de personas privadas de libertad</a></h3>
+            <p class="billete__res">Analiza el impacto social y emocional que viven las familias de personas privadas de libertad, especialmente la infancia.</p>
+            <div class="billete__org"><a href="ficha-entidad.html" class="orgl"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad del directorio]</span></span><span class="orgl__fl" aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>[dd mmm]</dd></div><div><dt>Llegada</dt><dd>[dd mmm]</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Voluntariado en general" data-micro="0" data-clase="fechas" data-demo-perm="1">
+          <div class="billete__cuerpo">
+            
+            <h3><a href="#" class="estirado">Voluntariado básico: «Construyamos tu voluntariado»</a></h3>
+            <p class="billete__res">Qué es la acción voluntaria, explicado de forma práctica y fácil de aplicar en el día a día.</p>
+            <div class="billete__org"><a href="ficha-entidad.html" class="orgl"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad del directorio]</span></span><span class="orgl__fl" aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>[dd mmm]</dd></div><div><dt>Llegada</dt><dd>31 dic</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Gestión de entidades" data-micro="1" data-clase="fechas" data-demo-perm="1">
+          <div class="billete__cuerpo">
+            <span class="sello-micro"><span aria-hidden="true">●</span>Microlearning · curso corto</span>
+            <h3><a href="#" class="estirado">El ciclo de gestión de las personas voluntarias</a></h3>
+            <p class="billete__res">Las 5 fases del ciclo de gestión de las personas voluntarias, con modelos de referencia.</p>
+            <div class="billete__org"><a href="#" class="orgl" target="_blank" rel="noopener"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad sin ficha]</span></span><span class="orgl__fl" aria-hidden="true">↗</span><span class="sr"> (se abre en una pestaña nueva)</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>12 feb</dd></div><div><dt>Llegada</dt><dd>31 dic</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Voluntariado en general" data-micro="1" data-clase="fechas" data-demo-perm="1">
+          <div class="billete__cuerpo">
+            <span class="sello-micro"><span aria-hidden="true">●</span>Microlearning · curso corto</span>
+            <h3><a href="#" class="estirado">Los 10 ámbitos del voluntariado</a></h3>
+            <p class="billete__res">El marco de la Ley 45/2015 y los 10 ámbitos en los que se puede hacer voluntariado.</p>
+            <div class="billete__org"><a href="ficha-entidad.html" class="orgl"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad del directorio]</span></span><span class="orgl__fl" aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>12 feb</dd></div><div><dt>Llegada</dt><dd>31 dic</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Gestión de entidades" data-micro="1" data-clase="fechas" data-demo-perm="1">
+          <div class="billete__cuerpo">
+            <span class="sello-micro"><span aria-hidden="true">●</span>Microlearning · curso corto</span>
+            <h3><a href="#" class="estirado">ODS y Voluntariado</a></h3>
+            <p class="billete__res">Pautas para que las entidades incorporen los Objetivos de Desarrollo Sostenible a su día a día.</p>
+            <div class="billete__org"><a href="ficha-entidad.html" class="orgl"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad del directorio]</span></span><span class="orgl__fl" aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>12 feb</dd></div><div><dt>Llegada</dt><dd>31 dic</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Educativo y ocio" data-micro="0" data-clase="fechas" data-demo-perm="1">
+          <div class="billete__cuerpo">
+            
+            <h3><a href="#" class="estirado">Voluntariado y educación</a></h3>
+            <p class="billete__res">Recursos para trabajar la solidaridad en el aula y relacionar voluntariado y educación.</p>
+            <div class="billete__org"><a href="#" class="orgl" target="_blank" rel="noopener"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad sin ficha]</span></span><span class="orgl__fl" aria-hidden="true">↗</span><span class="sr"> (se abre en una pestaña nueva)</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>[dd mmm]</dd></div><div><dt>Llegada</dt><dd>31 dic</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Socio-sanitario" data-micro="0" data-clase="fechas" data-demo-perm="1">
+          <div class="billete__cuerpo">
+            
+            <h3><a href="#" class="estirado">Cuidar a quienes cuidan en las entidades de voluntariado</a></h3>
+            <p class="billete__res">Estrategias para cuidar el bienestar del voluntariado, gestionar el estrés y dar espacio a las emociones de cuidar.</p>
+            <div class="billete__org"><a href="ficha-entidad.html" class="orgl"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad del directorio]</span></span><span class="orgl__fl" aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>[dd mmm]</dd></div><div><dt>Llegada</dt><dd>31 dic</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Social" data-micro="0" data-clase="fechas" data-demo-perm="1">
+          <div class="billete__cuerpo">
+            
+            <h3><a href="#" class="estirado">Voluntariado en Plan de Igualdad</a></h3>
+            <p class="billete__res">Pautas para un voluntariado sin estereotipos de género, con las mismas oportunidades y un entorno seguro y respetuoso.</p>
+            <div class="billete__org"><a href="ficha-entidad.html" class="orgl"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad del directorio]</span></span><span class="orgl__fl" aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>[dd mmm]</dd></div><div><dt>Llegada</dt><dd>31 dic</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Educativo y ocio" data-micro="1" data-clase="fechas" data-demo-perm="1">
+          <div class="billete__cuerpo">
+            <span class="sello-micro"><span aria-hidden="true">●</span>Microlearning · curso corto</span>
+            <h3><a href="#" class="estirado">Aprendizaje-Servicio para organizaciones sociales</a></h3>
+            <p class="billete__res">Introducción al Aprendizaje-Servicio, una metodología educativa con un claro componente social.</p>
+            <div class="billete__org"><a href="#" class="orgl" target="_blank" rel="noopener"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad sin ficha]</span></span><span class="orgl__fl" aria-hidden="true">↗</span><span class="sr"> (se abre en una pestaña nueva)</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>12 feb</dd></div><div><dt>Llegada</dt><dd>31 dic</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Gestión de entidades" data-micro="1" data-clase="fechas" data-demo-perm="1">
+          <div class="billete__cuerpo">
+            <span class="sello-micro"><span aria-hidden="true">●</span>Microlearning · curso corto</span>
+            <h3><a href="#" class="estirado">¿Cómo desarrollar formaciones por competencias?</a></h3>
+            <p class="billete__res">Por qué importan las competencias transversales del voluntariado y cómo diseñar su formación.</p>
+            <div class="billete__org"><a href="ficha-entidad.html" class="orgl"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad del directorio]</span></span><span class="orgl__fl" aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>12 feb</dd></div><div><dt>Llegada</dt><dd>31 dic</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Voluntariado en general" data-micro="0" data-clase="fechas" data-demo-perm="1">
+          <div class="billete__cuerpo">
+            
+            <h3><a href="#" class="estirado">Curso Técnico Auxiliar de Voluntariado</a></h3>
+            <p class="billete__res">Programar y coordinar actividades de voluntariado en una sociedad multicultural.</p>
+            <div class="billete__org"><a href="ficha-entidad.html" class="orgl"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad del directorio]</span></span><span class="orgl__fl" aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>[dd mmm]</dd></div><div><dt>Llegada</dt><dd>31 dic</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Socio-sanitario" data-micro="0" data-clase="fechas" data-demo-perm="1">
+          <div class="billete__cuerpo">
+            
+            <h3><a href="#" class="estirado">Realidades, creencias y mitos de la enfermedad mental</a></h3>
+            <p class="billete__res">Un acercamiento a la salud mental desde las personas, sus experiencias y sus vínculos.</p>
+            <div class="billete__org"><a href="#" class="orgl" target="_blank" rel="noopener"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad sin ficha]</span></span><span class="orgl__fl" aria-hidden="true">↗</span><span class="sr"> (se abre en una pestaña nueva)</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>[dd mmm]</dd></div><div><dt>Llegada</dt><dd>31 dic</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Gestión de entidades" data-micro="1" data-clase="fechas" data-demo-perm="1">
+          <div class="billete__cuerpo">
+            <span class="sello-micro"><span aria-hidden="true">●</span>Microlearning · curso corto</span>
+            <h3><a href="#" class="estirado">El viaje de los datos al conocimiento</a></h3>
+            <p class="billete__res">Del dato a la información útil: las etapas clave del ciclo de vida de los datos.</p>
+            <div class="billete__org"><a href="ficha-entidad.html" class="orgl"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad del directorio]</span></span><span class="orgl__fl" aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>12 feb</dd></div><div><dt>Llegada</dt><dd>31 dic</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+        <li class="billete" data-tema="Gestión de entidades" data-micro="1" data-clase="fechas" data-demo-perm="1">
+          <div class="billete__cuerpo">
+            <span class="sello-micro"><span aria-hidden="true">●</span>Microlearning · curso corto</span>
+            <h3><a href="#" class="estirado">Transformación digital para analógicos</a></h3>
+            <p class="billete__res">Qué es la transformación digital, explicado desde lo más básico.</p>
+            <div class="billete__org"><a href="ficha-entidad.html" class="orgl"><span class="logo-hueco" aria-hidden="true">LOGO</span><span class="orgl__txt"><span class="orgl__pre">Organiza</span><span class="orgl__n">[Entidad del directorio]</span></span><span class="orgl__fl" aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="billete__corte" aria-hidden="true"></div>
+          <div class="billete__talon">
+            <dl data-fechas><div><dt>Salida</dt><dd>12 feb</dd></div><div><dt>Llegada</dt><dd>31 dic</dd></div></dl>
+            <p class="billete__mod">Online<br>Todo el Estado</p>
+            <span class="billete__ver" aria-hidden="true">Ver curso →</span>
+          </div>
+        </li>
+      </ul>
+      <p class="vacio" data-vacio hidden>Ahora mismo no hay cursos de este tipo abiertos.</p>
+      <button type="button" class="btn3" style="align-self: center" data-mas>Ver más cursos <span aria-hidden="true">↓</span></button>
+    </div>
+  </section>
+
+  <section class="cierre" aria-label="¿Organizas un curso? Publícalo gratis.">
+    <div class="contenedor">
+      <h2 class="h2">¿Organizas un curso? <span class="it">Publícalo gratis.</span></h2>
+      <a href="para-entidades.html#curso" class="btn">Publica un curso <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</main>
+
+<!-- PIE -->
+<footer class="pie">
+  <section class="pie__cta" aria-labelledby="pie-cta-tit">
+    <p>Que nadie se quede con las ganas de ayudar.</p>
+    <h2 class="pie__cta-tit" id="pie-cta-tit">¿<em>Empezamos</em>?</h2>
+    <div class="botones">
+      <a class="btn" href="6-pasos.html">Hazte voluntario/a <span aria-hidden="true">→</span></a>
+      <a class="btn2" href="para-entidades.html">Soy una entidad</a>
+    </div>
+  </section>
+  <div class="pie__caja-wrap">
+    <div class="pie__caja">
+      <div class="pie__cols">
+        <div class="pie__marca">
+          <p class="marca" aria-hidden="true">voluntariado<span>.net</span></p>
+          <p>El portal para empezar a hacer voluntariado. Una iniciativa de</p>
+          <p class="logo-fund">Fundación Conecta<b>+</b></p>
+        </div>
+        <nav class="pie__col" aria-labelledby="pie-explora">
+          <h2 class="pie__tit" id="pie-explora">Explora</h2>
+          <ul role="list">
+            <li><a href="conoce.html">Conoce el voluntariado</a></li>
+            <li><a href="6-pasos.html">Hazte voluntario/a</a></li>
+            <li><a href="formate.html">Fórmate</a></li>
+            <li><a href="actualidad.html">Actualidad y recursos</a></li>
+            <li><a href="#">Archivo del foro</a></li>
+          </ul>
+        </nav>
+        <nav class="pie__col" aria-labelledby="pie-entidades">
+          <h2 class="pie__tit" id="pie-entidades">Para entidades</h2>
+          <ul role="list">
+            <li><a href="para-entidades.html#entidad">Añade tu entidad</a></li>
+            <li><a href="para-entidades.html#oferta">Publica una oferta</a></li>
+            <li><a href="para-entidades.html#curso">Publica un curso</a></li>
+            <li><a href="para-entidades.html#preguntas">Preguntas de entidades</a></li>
+          </ul>
+        </nav>
+        <nav class="pie__col" aria-labelledby="pie-fundacion">
+          <h2 class="pie__tit" id="pie-fundacion">La fundación</h2>
+          <ul role="list">
+            <li><a href="#">Quiénes somos</a></li>
+            <li><a href="#">Contacta</a></li>
+            <li><a href="#" target="_blank" rel="noopener" class="ext">Transparencia<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+            <li><a href="#" target="_blank" rel="noopener" class="ext">Campus Virtual<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+            <li><a href="#" target="_blank" rel="noopener" class="ext">Sedes<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+          </ul>
+        </nav>
+        <form class="pie__boletin" id="boletin" novalidate aria-labelledby="pie-boletin">
+          <h2 class="pie__tit" id="pie-boletin">Boletín</h2>
+          <div class="pie__campo">
+            <label class="sr" for="boletin-email">Tu email</label>
+            <input id="boletin-email" name="email" type="email" placeholder="tu@email.com" autocomplete="email" required aria-describedby="boletin-nota boletin-msg">
+            <button type="submit"><span aria-hidden="true">→</span><span class="sr">Suscribirme</span></button>
+          </div>
+          <p class="pie__msg" id="boletin-msg" aria-live="polite"></p>
+          <p class="pie__nota" id="boletin-nota">Un correo al mes. Al suscribirte aceptas la <a href="#">política de privacidad</a>.</p>
+        </form>
+      </div>
+      <div class="pie__base">
+        <span>© 2026 Fundación Conecta+</span>
+        <nav class="pie__legal" aria-label="Legal">
+          <ul role="list">
+            <li><a href="#">Aviso legal y privacidad</a></li>
+            <li><a href="#">Cookies</a></li>
+            <li><a href="#">Configurar cookies</a></li>
+            <li><a href="#">Accesibilidad</a></li>
+            <li><a href="#" target="_blank" rel="noopener" class="ext">Canal de denuncia<span class="sr"> (se abre en una pestaña nueva)</span></a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<!-- /PIE -->
+</body>
+</html>
