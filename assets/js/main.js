@@ -246,6 +246,13 @@
     }, { rootMargin: '-35% 0px -60% 0px' });
     secciones.forEach(function (s) { io.observe(s); });
     marcar(secciones[0].id);
+    // Solo se muestra cuando la primera pantalla (que ya lleva sus propios chips) ha salido de la vista
+    var hero = $('.hero');
+    if (hero) {
+      new IntersectionObserver(function (e) {
+        nav.classList.toggle('subnav--visible', !e[0].isIntersecting);
+      }, { rootMargin: '-120px 0px 0px 0px' }).observe(hero);
+    } else nav.classList.add('subnav--visible');
   }
 
   /* ---------- Carrusel de historias ---------- */
