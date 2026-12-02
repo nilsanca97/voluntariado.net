@@ -776,6 +776,53 @@
     });
   }
 
+  /* ---------- Home · cinta de cifras (pausable) ---------- */
+  function initCinta() {
+    var c = $('[data-cinta]');
+    if (!c) return;
+    var b = $('[data-pausa]', c);
+    var txt = $('.sr', b);
+    b.addEventListener('click', function () {
+      var pausada = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', String(pausada));
+      c.classList.toggle('cifras--pausada', pausada);
+      txt.textContent = pausada ? 'Reanudar el movimiento de las cifras' : 'Pausar el movimiento de las cifras';
+    });
+  }
+
+  /* ---------- Home · carrusel de noticias ---------- */
+  function initRail() {
+    var r = $('[data-rail]');
+    if (!r) return;
+    var lista = $('.rail__lista', r);
+    var barra = $('[data-rail-barra]', r);
+    var ant = $('[data-rail-ant]');
+    var sig = $('[data-rail-sig]');
+    function paso() {
+      var item = $('.rail__item', lista);
+      var gap = parseFloat(getComputedStyle(lista).columnGap) || 0;
+      var ancho = item.getBoundingClientRect().width + gap;
+      return Math.max(ancho, Math.floor((lista.clientWidth - 48) / ancho) * ancho);
+    }
+    function act() {
+      var max = lista.scrollWidth - lista.clientWidth;
+      var x = lista.scrollLeft;
+      ant.disabled = x <= 2;
+      sig.disabled = x >= max - 2;
+      var visible = Math.min(1, lista.clientWidth / lista.scrollWidth);
+      barra.style.setProperty('--visible', (visible * 100) + '%');
+      barra.style.setProperty('--desplaza', (max > 0 ? (x / max) * ((1 - visible) / visible) * 100 : 0) + '%');
+    }
+    function mover(dir) {
+      lista.scrollBy({ left: dir * paso(), behavior: reducido.matches ? 'auto' : 'smooth' });
+    }
+    ant.addEventListener('click', function () { mover(-1); });
+    sig.addEventListener('click', function () { mover(1); });
+    lista.addEventListener('scroll', function () { window.requestAnimationFrame(act); }, { passive: true });
+    window.addEventListener('resize', act);
+    act();
+  }
+
   /* ---------- Arranque ---------- */
   function init() {
     initCabecera();
@@ -791,6 +838,8 @@
     initEntidades();
     initActualidad();
     initCompartir();
+    initCinta();
+    initRail();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();

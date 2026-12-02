@@ -113,16 +113,15 @@
     </div>
   </section>
 
-  <div class="cifras">
-    <h2 class="sr">Cifras</h2>
-    <ul role="list">
-      <li><em>790</em> entidades</li>
-      <li><em>10</em> tipos de voluntariado</li>
-      <li><em>13</em> cursos abiertos</li>
-      <li><em>0 €</em> sin registro</li>
-      <li><em>6</em> pasos para empezar</li>
-    </ul>
-  </div>
+  <section class="cifras" aria-label="Cifras" data-cinta>
+    <div class="cifras__ventana">
+      <div class="cifras__pista">
+        <ul role="list"><li><em>790</em> entidades</li><li><em>[n]</em> ofertas abiertas</li><li><em>13</em> cursos abiertos</li><li><em>10</em> tipos de voluntariado</li><li><em>0 €</em> sin registro</li><li><em>6</em> pasos para empezar</li></ul>
+        <ul role="list" aria-hidden="true" class="cifras__copia"><li><em>790</em> entidades</li><li><em>[n]</em> ofertas abiertas</li><li><em>13</em> cursos abiertos</li><li><em>10</em> tipos de voluntariado</li><li><em>0 €</em> sin registro</li><li><em>6</em> pasos para empezar</li></ul>
+      </div>
+    </div>
+    <button type="button" class="cifras__pausa" aria-pressed="false" data-pausa><span class="ico-pausa" aria-hidden="true"></span><span class="sr">Pausar el movimiento de las cifras</span></button>
+  </section>
 
   <section class="seccion" aria-labelledby="quien-tit">
     <div class="contenedor pila" style="--pila: 48px">
@@ -294,29 +293,56 @@
     </div>
   </section>
 
-  <section class="seccion seccion--rosa" style="padding-block: 96px" aria-labelledby="actualidad-tit">
-    <div class="contenedor pila" style="--pila: 40px">
+  <section class="seccion seccion--rosa rail-seccion" style="padding-block: 96px" aria-labelledby="actualidad-tit">
+    <div class="contenedor">
       <div class="cabecera-seccion">
         <div class="cabecera-seccion__titulo"><p class="lab">04 · Actualidad</p><h2 class="h2" id="actualidad-tit">Lo que está<br><span class="it">pasando ahora.</span></h2></div>
-        <a href="actualidad.html" class="enlace-mas">Noticias y recursos <span aria-hidden="true">→</span></a>
+        <div class="rail__ctrl">
+          <a href="actualidad.html" class="enlace-mas">Noticias y recursos <span aria-hidden="true">→</span></a>
+          <button type="button" class="rail__flecha" data-rail-ant aria-controls="rail-noticias" disabled><span aria-hidden="true">←</span><span class="sr">Noticias anteriores</span></button>
+          <button type="button" class="rail__flecha" data-rail-sig aria-controls="rail-noticias"><span aria-hidden="true">→</span><span class="sr">Noticias siguientes</span></button>
+        </div>
       </div>
-      <ul class="noticias" role="list">
-        <li class="noticia">
-          <h3><a class="estirado" href="#">Bruselas reúne al voluntariado europeo para impulsar la inclusión y la participación ciudadana</a></h3>
-          <p class="lab">Noticia · <time datetime="2026-10-15">15/10/2026</time></p>
-          <div class="noticia__img" aria-hidden="true"></div>
+    </div>
+    <div class="rail" data-rail>
+      <ul class="rail__lista" id="rail-noticias" role="list" aria-label="Últimas noticias y entrevistas">
+        <li class="rail__item">
+          <h3 class="rail__tit"><a class="estirado" href="#">La Mesa del Tercer Sector de Castilla-La Mancha cumple…</a></h3>
+          <p class="rail__fecha"><time datetime="2026-09">sep 2026</time></p>
+          <div class="rail__img"><img src="assets/img/noticia-1.webp" alt="" loading="lazy" style="object-position: center 30%"><span class="ch ch--noticia rail__tag">Noticia</span></div>
         </li>
-        <li class="noticia">
-          <h3><a class="estirado" href="#">La Mesa del Tercer Sector de Castilla-La Mancha cumple 10 años y celebra su II Congreso</a></h3>
-          <p class="lab">Noticia · <time datetime="2026-09-17">17/09/2026</time></p>
-          <div class="noticia__img" aria-hidden="true" style="--g: 30% 70%"></div>
+        <li class="rail__item">
+          <h3 class="rail__tit"><a class="estirado" href="#">Entrevista a David Domínguez González, responsable de…</a></h3>
+          <p class="rail__fecha"><time datetime="2026-09">sep 2026</time></p>
+          <div class="rail__img"><img src="assets/img/noticia-2.webp" alt="" loading="lazy" style="object-position: center 30%"><span class="ch ch--entrevista rail__tag">Entrevista</span></div>
         </li>
-        <li class="noticia">
-          <h3><a class="estirado" href="#">Abiertas las inscripciones a los Campos de Voluntariado Internacional 2026</a></h3>
-          <p class="lab">Noticia · <time datetime="2026-08-04">04/08/2026</time></p>
-          <div class="noticia__img" aria-hidden="true" style="--g: 60% 60%"></div>
+        <li class="rail__item">
+          <h3 class="rail__tit"><a class="estirado" href="#">El Portal Europeo de la Juventud reúne oportunidades de…</a></h3>
+          <p class="rail__fecha"><time datetime="2026-08">ago 2026</time></p>
+          <div class="rail__img"><img src="assets/img/noticia-3.webp" alt="" loading="lazy" style="object-position: 35% center"><span class="ch ch--noticia rail__tag">Noticia</span></div>
+        </li>
+        <li class="rail__item">
+          <h3 class="rail__tit"><a class="estirado" href="#">Abiertas las inscripciones a los Campos de Voluntariado…</a></h3>
+          <p class="rail__fecha"><time datetime="2026-08">ago 2026</time></p>
+          <div class="rail__img"><img src="assets/img/noticia-4.webp" alt="" loading="lazy" style="object-position: center"><span class="ch ch--noticia rail__tag">Noticia</span></div>
+        </li>
+        <li class="rail__item">
+          <h3 class="rail__tit"><a class="estirado" href="#">La Muestra de Corto Social 2026 reivindica el cine como…</a></h3>
+          <p class="rail__fecha"><time datetime="2026-08">ago 2026</time></p>
+          <div class="rail__img"><img src="assets/img/noticia-5.webp" alt="" loading="lazy" style="object-position: center"><span class="ch ch--video rail__tag"><span aria-hidden="true">▶ </span>Vídeo</span></div>
+        </li>
+        <li class="rail__item">
+          <h3 class="rail__tit"><a class="estirado" href="#">Entrevista a Karina Gibert Oliveras, catedrática de…</a></h3>
+          <p class="rail__fecha"><time datetime="2026-08">ago 2026</time></p>
+          <div class="rail__img"><img src="assets/img/noticia-6.webp" alt="" loading="lazy" style="object-position: center 22%"><span class="ch ch--entrevista rail__tag">Entrevista</span></div>
+        </li>
+        <li class="rail__item">
+          <h3 class="rail__tit"><a class="estirado" href="#">Entrevista a Alberto Gago, director de la Agencia…</a></h3>
+          <p class="rail__fecha"><time datetime="2026-07">jul 2026</time></p>
+          <div class="rail__img"><img src="assets/img/noticia-7.webp" alt="" loading="lazy" style="object-position: center 35%"><span class="ch ch--entrevista rail__tag">Entrevista</span></div>
         </li>
       </ul>
+      <div class="rail__progreso" aria-hidden="true"><i data-rail-barra></i></div>
     </div>
   </section>
 
