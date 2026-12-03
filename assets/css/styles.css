@@ -836,6 +836,35 @@ body:has(.subnav) main [id] { scroll-margin-top: calc(var(--cab-total) + 90px); 
 }
 .der-mas__a:hover { color: var(--magenta-texto); }
 @media (max-width: 1023px) { .der { grid-template-columns: 1fr; } }
+/* Móvil: chips Derechos / Deberes (pestañas) y lista con el texto completo, sin panel */
+.der-movil { display: none; }
+@media (max-width: 760px) {
+  .der, .der-panel { display: none !important; }
+  .der-movil { display: flex; flex-direction: column; gap: 14px; scroll-margin-top: calc(var(--cab-total) + 16px); }
+  .der-movil__elige { font-size: 15px; font-weight: 600; }
+  .der-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .der-tab {
+    min-height: 52px; border-radius: 99px; border: 1px solid rgba(29, 20, 27, .3); background: var(--blanco); color: var(--tinta);
+    font-size: 15px; font-weight: 700; cursor: pointer; transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+  }
+  .der-tab--d[aria-selected="true"] { background: var(--verde); border-color: var(--verde); color: var(--blanco); }
+  .der-tab--b[aria-selected="true"] { background: var(--magenta); border-color: var(--magenta); color: var(--blanco); }
+  .der-lista { display: flex; flex-direction: column; gap: 14px; margin-top: 6px; }
+  .der-lista[hidden] { display: none; }
+  .der-lista ul { display: flex; flex-direction: column; gap: 10px; list-style: none; margin: 0; padding: 0; }
+  .der-item { display: flex; gap: 14px; align-items: flex-start; padding: 16px; border-radius: 18px; }
+  .der-item--d { background: var(--blanco); border: 1px solid rgba(28, 62, 43, .25); }
+  .der-item--b { background: var(--rosa); }
+  .der-item--menores { background: var(--noche-2); color: var(--sobre-oscuro); }
+  .der-item .der-tile__ico { flex: 0 0 auto; width: 40px; height: 40px; border-radius: 12px; }
+  .der-item--d .der-tile__ico { background: #EEF7D0; color: var(--verde); }
+  .der-item--b .der-tile__ico { background: var(--blanco); color: var(--magenta-texto); }
+  .der-item__txt { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .der-item__t { font-size: 16px; font-weight: 700; line-height: 1.3; }
+  .der-item__d { font-size: 15px; line-height: 1.5; color: var(--texto-2); }
+  .der-item--menores .der-item__d { color: var(--sobre-oscuro-2); }
+  .der-ir-deberes { align-self: stretch; }
+}
 @media (max-width: 600px) {
   .der__rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .der-tile { min-height: 112px; padding: 14px; border-radius: 18px; }

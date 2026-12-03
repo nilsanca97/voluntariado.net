@@ -360,6 +360,21 @@
     });
   }
 
+  /* Móvil: pestañas Derechos / Deberes */
+  function initDerechosMovil() {
+    var m = $('[data-der-movil]');
+    if (!m) return;
+    var lista = $('[role="tablist"]', m);
+    var activar = pestanas(lista, function (t) {
+      $$('[role="tabpanel"]', m).forEach(function (p) { p.hidden = p.id !== t.getAttribute('aria-controls'); });
+    });
+    $('[data-ir-deberes]', m).addEventListener('click', function () {
+      activar($('#der-tab-b'), true);
+      if (window.vnSaltoSeccion) window.vnSaltoSeccion(900);
+      m.scrollIntoView({ block: 'start', behavior: reducido.matches ? 'auto' : 'smooth' });
+    });
+  }
+
   /* ---------- 6 pasos · línea de metro ---------- */
   function initMetro() {
     var m = $('[data-metro]');
@@ -1003,6 +1018,7 @@
     initSubnav();
     initCarrusel();
     initDerechos();
+    initDerechosMovil();
     initMetro();
     initDirectorio();
     initOfertas();
