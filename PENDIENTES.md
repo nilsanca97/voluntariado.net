@@ -48,5 +48,4 @@ Puntos abiertos del pie (los ya decididos están aplicados: sin «Archivo del fo
 5. **«Contacta» aparece dos veces** (menú principal y columna «La fundación»): cuando exista la página de contacto, que ambos lleven al mismo sitio.
 6. **Logo en el pie:** ahora es el nombre en texto. Poner el logo de voluntariado.net cuando exista (ver «Logo de voluntariado.net») o, mientras tanto, el de Fundación Conecta+ como en la cabecera.
 7. **Pie en móvil:** el mockup de móvil plegaba las columnas en desplegables. Ahora están abiertas en dos columnas (recomendado para usuarios con poca experiencia). Confirmar.
-8. **Franja «¿Empezamos?» en 6 pasos:** decidir si en `6-pasos.html` el botón «Hazte voluntario/a» se sustituye por «Ver ofertas abiertas» o si la franja se quita en esa página.
 

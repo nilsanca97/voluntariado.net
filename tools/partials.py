@@ -52,7 +52,13 @@ for ruta in sorted(RAIZ.glob("*.html")):
     m = re.search(r'<body[^>]*data-seccion="([^"]*)"', texto)
     seccion = m.group(1) if m else ""
     nuevo = bloque(texto, "CABECERA", cabecera(ruta.name, seccion))
-    nuevo = bloque(nuevo, "PIE", PIE)
+    pie = PIE
+    if ruta.name == "6-pasos.html":
+        # Al final de la guía, el siguiente paso natural son las ofertas (no repetir «Hazte voluntario/a»)
+        pie = pie.replace(
+            '<a class="btn" href="6-pasos.html">Hazte voluntario/a <span aria-hidden="true">→</span></a>',
+            '<a class="btn" href="ofertas.html">Ver ofertas abiertas <span aria-hidden="true">→</span></a>')
+    nuevo = bloque(nuevo, "PIE", pie)
     if nuevo != texto:
         ruta.write_text(nuevo, encoding="utf-8")
         print("actualizada", ruta.name)
