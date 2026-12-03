@@ -170,27 +170,6 @@
     });
   }
 
-  /* ---------- Búsqueda rápida de la Home ---------- */
-  function initBusquedaRapida() {
-    var f = $('#busqueda-rapida');
-    if (!f) return;
-    f.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var destino = $('#rapida-busco', f).value;
-      var params = new URLSearchParams();
-      var tipo = f.elements.tipo.value;
-      var prov = f.elements.provincia.value;
-      if (destino === 'formate.html') {
-        if (tipo) params.set('tema', tipo);
-      } else {
-        if (tipo) params.set('tipo', tipo);
-        if (prov) params.set('provincia', prov);
-      }
-      var qs = params.toString();
-      window.location.href = destino + (qs ? '?' + qs : '');
-    });
-  }
-
   /* ---------- Utilidades ---------- */
   var params = new URLSearchParams(window.location.search);
   function norm(t) { return (t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
@@ -1053,7 +1032,6 @@
     initCabecera();
     initBoletin();
     initCortinas();
-    initBusquedaRapida();
     initSubnav();
     initCarrusel();
     initDerechos();

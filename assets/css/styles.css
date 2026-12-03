@@ -433,32 +433,12 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
 .hero--inicio .hero__txt { max-width: 720px; gap: 24px; }
 .hero--inicio .hero__lead { max-width: 480px; }
 
-.rapida {
-  flex: 0 1 380px; min-width: 0; background: rgba(30, 22, 32, .78); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
-  border: 1px solid rgba(248, 241, 246, .14); border-radius: var(--radio-l); padding: 28px; display: flex; flex-direction: column; gap: 16px;
-}
-.rapida__tit { font-size: 24px; font-weight: 300; letter-spacing: -.04em; }
-.rapida__tit em { font-style: italic; font-weight: 400; color: var(--magenta-oscuro); }
-.rapida label { display: flex; flex-direction: column; gap: 6px; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--sobre-oscuro-3); }
-.rapida select {
-  min-height: 46px; border-radius: 14px; border: 1px solid rgba(248, 241, 246, .25); background-color: rgba(13, 10, 13, .6); color: var(--sobre-oscuro);
-  padding: 0 40px 0 12px; font-size: 15px; letter-spacing: 0; text-transform: none; appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23F8F1F6' stroke-width='1.6'/%3E%3C/svg%3E");
-  background-repeat: no-repeat; background-position: right 14px center;
-}
-.rapida select option { background: var(--noche-2); color: var(--sobre-oscuro); }
-.rapida button {
-  min-height: 48px; display: inline-flex; justify-content: center; align-items: center; gap: 8px; border-radius: 999px; border: 0;
-  background: var(--sobre-oscuro); color: var(--tinta); font-size: 14px; font-weight: 700; cursor: pointer;
-}
-.rapida button:hover { background: var(--blanco); }
 @media (max-width: 760px) {
-  /* Móvil: la foto y el texto ocupan exactamente la primera pantalla; el formulario «¿Qué buscas?» queda justo debajo */
+  /* Móvil: la foto y el texto ocupan exactamente la primera pantalla */
   .hero--inicio { padding-top: calc(var(--cab-total) + 24px); padding-bottom: 40px; }
   .hero--inicio .hero__img, .hero--inicio::before { bottom: auto; height: 100vh; height: 100svh; }
   .hero--inicio .hero__txt { justify-content: flex-end; min-height: calc(100vh - var(--cab-total) - 64px); min-height: calc(100svh - var(--cab-total) - 64px); }
-  .rapida { flex-basis: 100%; padding: 22px; }
-}
+  }
 
 /* Cinta de cifras en movimiento (se para al pasar el ratón, con el foco, con el botón o con movimiento reducido) */
 .cifras { position: relative; display: flex; align-items: center; background: var(--noche-2); color: var(--sobre-oscuro-3); }
@@ -491,12 +471,11 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
 .hero--inicio { padding-bottom: calc(72px + var(--cinta-alto)); }
 @media (max-width: 760px) {
   :root { --cinta-alto: 56px; }
-  /* Móvil: foto + texto + cinta = primera pantalla; el formulario «¿Qué buscas?» queda debajo */
+  /* Móvil: foto + texto + cinta = primera pantalla */
   .hero--inicio { padding-bottom: 40px; }
   .cifras--hero { top: calc(100vh - var(--cinta-alto)); top: calc(100svh - var(--cinta-alto)); bottom: auto; }
   .hero--inicio .hero__img, .hero--inicio::before { height: calc(100vh - var(--cinta-alto)) !important; height: calc(100svh - var(--cinta-alto)) !important; }
   .hero--inicio .hero__txt { min-height: calc(100vh - var(--cab-total) - 64px - var(--cinta-alto)) !important; min-height: calc(100svh - var(--cab-total) - 64px - var(--cinta-alto)) !important; }
-  .hero--inicio .rapida { margin-top: calc(var(--cinta-alto) + 8px); }
 }
 @media (min-width: 761px) and (max-width: 1100px) {
   /* Tableta: texto y formulario apilados; se reduce el aire para que quepan con la cinta en la primera pantalla */
