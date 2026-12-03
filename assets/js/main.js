@@ -339,7 +339,7 @@
     if (!d) return;
     var tiles = $$('.der-tile', d);
     var panel = $('[data-der-panel]');
-    var unaColumna = window.matchMedia('(max-width: 1023px)');
+    var unaColumna = window.matchMedia('(max-width: 1199px)');
     unaColumna.addEventListener('change', function (m) { if (!m.matches) d.after(panel); });
     tiles.forEach(function (t) {
       t.addEventListener('click', function () {

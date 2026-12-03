@@ -835,11 +835,30 @@ body:has(.subnav) main [id] { scroll-margin-top: calc(var(--cab-total) + 90px); 
   text-decoration: underline; text-decoration-color: rgba(165, 8, 138, .45); text-underline-offset: 4px;
 }
 .der-mas__a:hover { color: var(--magenta-texto); }
-@media (max-width: 1023px) { .der { grid-template-columns: 1fr; } }
+/* Escritorio compacto: todo el apartado cabe en una pantalla (tarjetas horizontales, panel debajo) */
+.seccion--derechos { padding-block: 64px; }
+.seccion--derechos .cabecera-seccion { align-items: flex-end; }
+.seccion--derechos .der-intro { max-width: 520px; font-size: 16px; }
+.der-ayuda { font-size: 15px; font-weight: 600; color: var(--texto-2); }
+.der__grupo { gap: 10px; }
+.der__rejilla { gap: 8px; }
+.der-tile { flex-direction: row; align-items: center; justify-content: flex-start; min-height: 60px; gap: 10px; padding: 8px 10px 8px 8px; border-radius: 16px; }
+.der-tile__ico { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 10px; }
+.der-tile__ico svg { width: 20px; height: 20px; }
+.der-tile[aria-pressed="true"] { transform: none; }
+.der-panel { min-height: 0; padding: 22px 32px; gap: 24px; border-radius: 24px; }
+.der-panel__t { font-size: 22px; }
+.der-panel__d { font-size: 16px; }
+.der-mas { padding-top: 14px; gap: 4px 16px; }
+.der-mas__tit { font-size: 11px; letter-spacing: .14em; }
+.der-mas__a { font-size: 13px; }
+.der__rejilla li, .der-tile { min-width: 0; }
+.seccion--derechos .der-tile__t { font-size: 14px; }
+@media (max-width: 1199px) { .der { grid-template-columns: 1fr; } }
 /* Móvil: chips Derechos / Deberes (pestañas) y lista con el texto completo, sin panel */
 .der-movil { display: none; }
 @media (max-width: 760px) {
-  .der, .der-panel { display: none !important; }
+  .der, .der-panel, .der-ayuda { display: none !important; }
   .der-movil { display: flex; flex-direction: column; gap: 14px; scroll-margin-top: calc(var(--cab-total) + 16px); }
   .der-movil__elige { font-size: 15px; font-weight: 600; }
   .der-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
