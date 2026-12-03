@@ -560,6 +560,43 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
   .cortina { scroll-snap-align: start; }
 }
 
+/* ---------- Tipos en móvil: mosaico (Home) y lista (Conoce) ---------- */
+.solo-movil, .tipos-mosaico, .tipos-detalle, .tipos-lista { display: none; }
+@media (max-width: 760px) {
+  .solo-escritorio, .cortinas { display: none !important; }
+  .solo-movil { display: inline; }
+  /* Home: los 10 tipos a la vista, cada uno lleva a sus ofertas */
+  .tipos-mosaico { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; list-style: none; margin: 0; padding: 0; }
+  .tipo-tesela {
+    position: relative; isolation: isolate; display: flex; align-items: flex-end; aspect-ratio: 1 / 1; padding: 12px; border-radius: 20px; overflow: hidden;
+    background: var(--noche-2); color: var(--blanco); text-decoration: none; transition: transform .15s ease;
+  }
+  .tipo-tesela img { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, center) center; }
+  .tipo-tesela::before {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(206, 11, 165, .22) 0%, rgba(13, 10, 13, .05) 30%, rgba(13, 10, 13, .7) 62%, rgba(13, 10, 13, .95) 100%);
+  }
+  .tipo-tesela:active { transform: scale(.97); }
+  .tipo-tesela:hover { color: var(--blanco); }
+  .tipo-tesela:focus-visible { outline: var(--foco); outline-offset: 3px; }
+  .tipo-tesela__num {
+    position: absolute; left: 10px; top: 10px; z-index: 1; width: 30px; height: 30px; border-radius: 99px; background: var(--lima); color: var(--tinta);
+    display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700;
+  }
+  .tipo-tesela__t { position: relative; z-index: 1; text-shadow: 0 1px 8px rgba(13, 10, 13, .6); font-size: 17px; font-weight: 600; line-height: 1.2; letter-spacing: -.01em; }
+  .tipos-detalle { display: inline-flex; align-self: flex-start; }
+  /* Conoce: lista con miniatura y descripción */
+  .tipos-lista { display: flex; flex-direction: column; gap: 10px; list-style: none; margin: 0; padding: 0; }
+  .tipo-fila { display: flex; align-items: center; gap: 14px; padding: 12px 14px 12px 12px; border-radius: 20px; background: var(--blanco); color: var(--tinta); text-decoration: none; }
+  .tipo-fila:hover { color: var(--tinta); }
+  .tipo-fila img { flex: 0 0 auto; width: 64px; height: 64px; border-radius: 99px; object-fit: cover; }
+  .tipo-fila__txt { flex: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .tipo-fila__t { font-size: 17px; font-weight: 700; }
+  .tipo-fila__d { font-size: 14px; line-height: 1.45; color: var(--texto-2); }
+  .tipo-fila .circ { width: 40px; height: 40px; }
+  .tipo-fila:active .circ { background: var(--magenta); border-color: var(--magenta); color: var(--blanco); }
+}
+
 /* ---------- Bloque Fórmate (home) ---------- */
 .dos-col { display: flex; flex-wrap: wrap; gap: 48px; align-items: stretch; }
 .dos-col__a { flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
