@@ -442,6 +442,32 @@
     });
   }
 
+  /* ---------- 6 pasos · línea de metro vertical (móvil) ---------- */
+  function initMetroVertical() {
+    var l = $('[data-metro-v]');
+    if (!l) return;
+    var pasos = $$('[data-paso-v]', l);
+    var movil = window.matchMedia('(max-width: 760px)');
+    function act() {
+      if (!movil.matches) return;
+      var r = l.getBoundingClientRect();
+      var mitad = window.innerHeight * 0.55;
+      // la línea se rellena hasta la altura de lectura (algo por debajo de la mitad de la pantalla)
+      var p = Math.max(0, Math.min(1, (mitad - r.top - 20) / (r.height - 40)));
+      l.style.setProperty('--progreso', reducido.matches ? 1 : p);
+      var actual = -1;
+      pasos.forEach(function (el, i) { if (el.getBoundingClientRect().top < mitad) actual = i; });
+      if (actual < 0) actual = 0;
+      pasos.forEach(function (el, i) {
+        el.classList.toggle('metro-v__paso--hecho', i < actual);
+        el.classList.toggle('metro-v__paso--actual', i === actual);
+      });
+    }
+    window.addEventListener('scroll', function () { window.requestAnimationFrame(act); }, { passive: true });
+    window.addEventListener('resize', act);
+    act();
+  }
+
   /* ---------- Directorio ---------- */
   var CAUSAS = {
     'Social': ['Discapacidad', 'Infancia, juventud y familia', 'Inmigración y refugio', 'Personas mayores', 'Reclusos y ex-reclusos', 'Sin hogar'],
@@ -1034,6 +1060,7 @@
     initDerechosMovil();
     initHistoriasMovil();
     initMetro();
+    initMetroVertical();
     initDirectorio();
     initOfertas();
     initFormate();

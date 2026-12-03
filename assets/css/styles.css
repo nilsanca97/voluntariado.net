@@ -1000,6 +1000,39 @@ body:has(.subnav) main [id] { scroll-margin-top: calc(var(--cab-total) + 90px); 
   .paso__tit { font-size: 22px; }
 }
 
+/* 6 pasos en móvil: línea de metro vertical que se recorre bajando */
+.metro-v { display: none; }
+@media (max-width: 760px) {
+  .metro, #camino .intro { display: none !important; }
+  .metro-v { --progreso: 0; position: relative; display: flex; flex-direction: column; gap: 22px; list-style: none; margin: 0; padding: 0; }
+  .metro-v::before, .metro-v::after { content: ""; position: absolute; left: 19px; top: 20px; width: 4px; border-radius: 4px; }
+  .metro-v::before { bottom: 20px; background: rgba(29, 20, 27, .12); }
+  .metro-v::after { height: calc((100% - 40px) * var(--progreso)); background: var(--magenta); box-shadow: 0 0 12px rgba(206, 11, 165, .45); }
+  .metro-v__paso { position: relative; padding-left: 58px; }
+  .metro-v__est {
+    position: absolute; left: 0; top: 0; z-index: 1; width: 42px; height: 42px; border-radius: 99px;
+    display: inline-flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700;
+    background: var(--blanco); color: var(--texto-2); border: 2px solid rgba(29, 20, 27, .3); transition: all .4s ease;
+  }
+  .metro-v__paso--hecho .metro-v__est { background: var(--magenta); color: var(--blanco); border-color: var(--magenta); }
+  .metro-v__paso--actual .metro-v__est { background: var(--lima); color: var(--tinta); border-color: var(--lima); box-shadow: 0 0 0 6px rgba(196, 242, 29, .3); }
+  .metro-v__paso--meta .metro-v__est { width: 46px; height: 46px; left: -2px; }
+  .metro-v__paso--meta.metro-v__paso--actual .metro-v__est { box-shadow: 0 0 0 6px rgba(196, 242, 29, .35), 0 0 24px 6px rgba(196, 242, 29, .5); }
+  .metro-v__card { display: grid; grid-template-columns: minmax(0, 1fr) 64px; column-gap: 12px; row-gap: 8px; padding: 18px 18px 20px; border-radius: 22px; background: var(--blanco); }
+  .metro-v__card > :not(.metro-v__tit):not(.metro-v__img) { grid-column: 1 / -1; }
+  #camino { scroll-margin-top: 0; }
+  .metro-v__tit { display: flex; flex-direction: column; gap: 2px; font-size: 26px; font-weight: 300; letter-spacing: -.04em; line-height: 1.1; }
+  .metro-v__num { font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--magenta-texto); }
+  .metro-v__img { grid-column: 2; grid-row: 1; width: 64px; height: 64px; object-fit: contain; }
+  .metro-v__tit { grid-column: 1; grid-row: 1; align-self: center; }
+  .metro-v__q { font-size: 18px; font-style: italic; color: var(--magenta-texto); }
+  .metro-v__t { font-size: 16px; line-height: 1.55; color: var(--texto-2); }
+  .metro-v__btn { align-self: stretch; margin-top: 8px; }
+}
+@media (max-width: 760px) and (prefers-reduced-motion: reduce) {
+  .metro-v::after { height: calc(100% - 40px); }
+}
+
 /* ==========================================================================
    Filtros (Directorio, Ofertas, Fórmate, Actualidad)
    ========================================================================== */
