@@ -29,3 +29,7 @@ Ahora las 10 historias están en Conoce (en móvil: 3 visibles y «Ver más hist
 
 Ahora las 15 preguntas están en Conoce. En WordPress, valorar una página de «Ayuda / Preguntas frecuentes» si crecen (más de 30, con buscador) o si se quieren unir con las «Preguntas de entidades» de Para entidades en un único centro de ayuda. Una página de preguntas frecuentes bien marcada (datos estructurados FAQPage) además ayuda a aparecer en Google. El enlace «Escríbenos» del final del bloque está pendiente de la página de contacto.
 
+## Menú: «Hazte voluntario/a» como desplegable
+
+La sección «Hazte voluntario/a» tiene tres páginas (6 pasos, Directorio de entidades y Ofertas), pero el menú solo lleva a 6 pasos. Valorar convertir ese enlace en un desplegable (como en el HUB de Fundación Conecta+) con: «Empieza en 6 pasos», «Busca una entidad» y «Ofertas de voluntariado», para que cada persona elija su puerta desde cualquier página. Afecta a la cabecera de escritorio y al menú de móvil (accesible con teclado: botón con aria-expanded y Esc para cerrar).
+
