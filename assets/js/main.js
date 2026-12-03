@@ -333,6 +333,33 @@
     });
   }
 
+  /* ---------- Conoce · derechos y deberes (mosaico de iconos) ---------- */
+  function initDerechos() {
+    var d = $('[data-derechos]');
+    if (!d) return;
+    var tiles = $$('.der-tile', d);
+    var panel = $('[data-der-panel]');
+    var unaColumna = window.matchMedia('(max-width: 1023px)');
+    unaColumna.addEventListener('change', function (m) { if (!m.matches) d.after(panel); });
+    tiles.forEach(function (t) {
+      t.addEventListener('click', function () {
+        tiles.forEach(function (o) { o.setAttribute('aria-pressed', String(o === t)); });
+        var esD = t.dataset.k === 'd';
+        panel.classList.toggle('der-panel--d', esD);
+        panel.classList.toggle('der-panel--b', !esD);
+        $('[data-etq]', panel).textContent = esD ? 'Tienes derecho a' : 'Te comprometes a';
+        $('[data-t]', panel).textContent = t.dataset.t;
+        $('[data-d]', panel).textContent = t.dataset.d;
+        // en una columna (tableta y móvil), el panel se coloca justo debajo de la lista del elemento pulsado
+        var grupo = t.closest('.der__grupo');
+        if (unaColumna.matches) grupo.appendChild(panel);
+        // en pantallas pequeñas el panel puede quedar fuera de la vista: se acerca sin mover el foco
+        var r = panel.getBoundingClientRect();
+        if (r.bottom > window.innerHeight || r.top < 0) panel.scrollIntoView({ block: 'nearest', behavior: reducido.matches ? 'auto' : 'smooth' });
+      });
+    });
+  }
+
   /* ---------- 6 pasos · línea de metro ---------- */
   function initMetro() {
     var m = $('[data-metro]');
@@ -975,6 +1002,7 @@
     initBusquedaRapida();
     initSubnav();
     initCarrusel();
+    initDerechos();
     initMetro();
     initDirectorio();
     initOfertas();

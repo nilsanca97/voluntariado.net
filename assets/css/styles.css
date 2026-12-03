@@ -787,6 +787,66 @@ body:has(.subnav) main [id] { scroll-margin-top: calc(var(--cab-total) + 90px); 
   .carrusel__mandos { justify-content: center; }
 }
 
+/* ---------- Derechos y deberes · mosaico de iconos (opción C) ---------- */
+.der-intro { max-width: 760px; font-size: 18px; line-height: 1.6; }
+.der-intro a { font-weight: 700; }
+.der { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.der__grupo { display: flex; flex-direction: column; gap: 16px; }
+.der__grupo .der-panel { margin-top: 4px; }
+.der__tit { font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+.der__tit--d { color: var(--verde); }
+.der__tit--b { color: var(--magenta-texto); }
+.der__rejilla { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; list-style: none; margin: 0; padding: 0; }
+.der__rejilla li { display: flex; }
+.der-tile {
+  flex: 1; min-height: 128px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; padding: 18px; border-radius: 22px;
+  text-align: left; cursor: pointer; transition: background-color .25s ease, color .25s ease, border-color .25s ease, transform .25s ease;
+}
+.der-tile--d { background: var(--blanco); color: var(--tinta); border: 1px solid rgba(28, 62, 43, .25); }
+.der-tile--b { background: var(--rosa); color: var(--tinta); border: 1px solid transparent; }
+.der-tile--menores { background: var(--noche-2); color: var(--sobre-oscuro); border-color: var(--noche-2); }
+.der-tile__ico { display: flex; width: 48px; height: 48px; border-radius: 14px; align-items: center; justify-content: center; }
+.der-tile--d .der-tile__ico { background: #EEF7D0; color: var(--verde); }
+.der-tile--b .der-tile__ico { background: var(--blanco); color: var(--magenta-texto); }
+.der-tile__t { font-size: 15px; font-weight: 600; line-height: 1.3; }
+.der-tile--d:hover { border-color: var(--verde); }
+.der-tile--b:hover { border-color: var(--magenta); }
+.der-tile[aria-pressed="true"] { transform: translateY(-4px); }
+.der-tile--d[aria-pressed="true"] { background: var(--verde); color: var(--blanco); border-color: var(--verde); }
+.der-tile--d[aria-pressed="true"] .der-tile__ico { background: var(--lima); color: var(--tinta); }
+.der-tile--b[aria-pressed="true"] { background: var(--magenta); color: var(--blanco); border-color: var(--magenta); }
+.der-tile--b[aria-pressed="true"] .der-tile__ico { background: var(--blanco); color: var(--magenta-texto); }
+.der-panel {
+  display: flex; align-items: center; gap: 28px; padding: 32px 40px; border-radius: 32px; min-height: 150px; color: var(--sobre-oscuro);
+  transition: background-color .4s ease; scroll-margin-bottom: 24px;
+}
+.der-panel--d { background: var(--verde); }
+.der-panel--b { background: var(--noche-2); }
+.der-panel__etq { flex: none; padding: 10px 16px; border-radius: 99px; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.der-panel--d .der-panel__etq { background: var(--lima); color: var(--tinta); }
+.der-panel--b .der-panel__etq { background: var(--magenta); color: var(--blanco); }
+.der-panel__txt { display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto; min-width: 0; }
+.der-panel__t { font-size: 28px; font-weight: 400; letter-spacing: -.03em; }
+.der-panel__d { font-size: 18px; line-height: 1.55; }
+.der-mas { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; padding-top: 28px; border-top: 1px solid var(--linea); }
+.der-mas__tit { font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--texto-2); }
+.der-mas__a {
+  display: inline-flex; align-items: center; gap: 6px; min-height: var(--toque); color: var(--tinta); font-size: 14px; font-weight: 600;
+  text-decoration: underline; text-decoration-color: rgba(165, 8, 138, .45); text-underline-offset: 4px;
+}
+.der-mas__a:hover { color: var(--magenta-texto); }
+@media (max-width: 1023px) { .der { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+  .der__rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .der-tile { min-height: 112px; padding: 14px; border-radius: 18px; }
+  .der-tile__ico { width: 40px; height: 40px; }
+  .der-tile__ico svg { width: 24px; height: 24px; }
+  .der-panel { flex-direction: column; align-items: flex-start; gap: 14px; padding: 24px; border-radius: 24px; min-height: 0; }
+  .der-panel__t { font-size: 22px; }
+  .der-panel__d { font-size: 16px; }
+  .der-intro { font-size: 16px; }
+}
+
 /* ==========================================================================
    6 PASOS · línea de metro
    ========================================================================== */
