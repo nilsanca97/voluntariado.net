@@ -485,6 +485,34 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
   .cifras em { font-size: 18px; }
   .cifras li::after { margin: 0 18px; }
 }
+/* Home: la cinta va dentro de la primera pantalla, pegada a su borde inferior */
+:root { --cinta-alto: 62px; }
+.cifras--hero { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; height: var(--cinta-alto); }
+.hero--inicio { padding-bottom: calc(72px + var(--cinta-alto)); }
+@media (max-width: 760px) {
+  :root { --cinta-alto: 56px; }
+  /* Móvil: foto + texto + cinta = primera pantalla; el formulario «¿Qué buscas?» queda debajo */
+  .hero--inicio { padding-bottom: 40px; }
+  .cifras--hero { top: calc(100vh - var(--cinta-alto)); top: calc(100svh - var(--cinta-alto)); bottom: auto; }
+  .hero--inicio .hero__img, .hero--inicio::before { height: calc(100vh - var(--cinta-alto)) !important; height: calc(100svh - var(--cinta-alto)) !important; }
+  .hero--inicio .hero__txt { min-height: calc(100vh - var(--cab-total) - 64px - var(--cinta-alto)) !important; min-height: calc(100svh - var(--cab-total) - 64px - var(--cinta-alto)) !important; }
+  .hero--inicio .rapida { margin-top: calc(var(--cinta-alto) + 8px); }
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  /* Tableta: texto y formulario apilados; se reduce el aire para que quepan con la cinta en la primera pantalla */
+  .hero--inicio { padding-top: calc(var(--cab-total) + 24px); padding-bottom: calc(32px + var(--cinta-alto)); }
+  .hero--inicio .hero__in { gap: 28px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --cinta-alto: 84px; }
+}
+@media (prefers-reduced-motion: reduce) and (max-width: 760px) {
+  :root { --cinta-alto: 84px; }
+  .cifras--hero .cifras__ventana { padding-block: 10px; }
+  .cifras--hero ul { font-size: 10px; letter-spacing: .06em; gap: 4px 0; }
+  .cifras--hero em { font-size: 16px; }
+  .cifras--hero li::after { margin: 0 10px; }
+}
 @media (prefers-reduced-motion: reduce) {
   /* Sin movimiento: la franja queda quieta y en varias líneas */
   .cifras__pista { animation: none; width: auto; }
