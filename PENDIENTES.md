@@ -24,3 +24,8 @@ Cuando estén las fotos: adjuntarlas indicando el hueco (N4, F1, F2). Las que es
 ## Historias: ¿página propia en el futuro?
 
 Ahora las 10 historias están en Conoce (en móvil: 3 visibles y «Ver más historias»). Valorar una página propia de testimonios si las historias crecen mucho (30–50 o más), si cada una tendrá contenido ampliado (texto largo, entrevista, vídeo, foto real) o si se quieren filtrar por tipo de voluntariado o lugar. En ese caso: 3 historias destacadas en Conoce + enlace «Ver todas las historias →».
+
+## Preguntas frecuentes: ¿página propia en la web definitiva?
+
+Ahora las 15 preguntas están en Conoce. En WordPress, valorar una página de «Ayuda / Preguntas frecuentes» si crecen (más de 30, con buscador) o si se quieren unir con las «Preguntas de entidades» de Para entidades en un único centro de ayuda. Una página de preguntas frecuentes bien marcada (datos estructurados FAQPage) además ayuda a aparecer en Google. El enlace «Escríbenos» del final del bloque está pendiente de la página de contacto.
+

@@ -734,6 +734,25 @@ body:has(.subnav) main [id] { scroll-margin-top: calc(var(--cab-total) + 90px); 
 .faq--compacta summary::after { width: 32px; height: 32px; font-size: 16px; }
 .faq--compacta details > :not(summary) { font-size: 14px; margin-bottom: 14px; }
 @media (max-width: 760px) { .faq summary { font-size: 18px; } }
+.faq-grupo__n { color: var(--texto-2); font-weight: 600; }
+.faq-salida { margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 24px 28px; border-radius: 24px; background: var(--rosa); }
+.faq-salida__t { font-size: 20px; font-weight: 600; letter-spacing: -.02em; }
+.faq-salida__d { flex: 1 1 200px; font-size: 15px; color: var(--texto-2); }
+@media (max-width: 760px) {
+  /* Móvil: cada pregunta en una tarjeta; la abierta se marca en magenta con la respuesta dentro */
+  #faq { background: var(--rosa); }
+  #faq .faq-grupo { margin: 28px 0 10px; font-size: 13px; }
+  #faq .faq-grupo:first-child { margin-top: 0; }
+  #faq .faq { border-bottom: 0; display: flex; flex-direction: column; gap: 10px; }
+  #faq .faq details { border: 1px solid transparent; border-radius: 18px; background: var(--blanco); padding: 0 16px; transition: border-color .2s ease; }
+  #faq .faq details[open] { border-color: var(--magenta); }
+  #faq .faq summary { min-height: 64px; padding: 14px 0; font-size: 17px; gap: 12px; }
+  #faq .faq summary::after { width: 36px; height: 36px; }
+  #faq .faq details > :not(summary) { margin: 0 0 18px; padding-top: 14px; border-top: 1px solid var(--linea); font-size: 15px; }
+  #faq .faq-salida { background: var(--blanco); flex-direction: column; align-items: stretch; text-align: left; padding: 22px 20px; }
+  #faq .faq-salida .btn { align-self: stretch; margin-top: 10px; }
+  #faq .faq-salida__d { flex: none; }
+}
 
 /* ==========================================================================
    CONOCE
