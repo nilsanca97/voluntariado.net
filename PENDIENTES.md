@@ -37,3 +37,16 @@ La sección «Hazte voluntario/a» tiene tres páginas (6 pasos, Directorio de e
 
 Repasar y decidir qué hacer con el bloque final de `6-pasos.html` («Voluntariado con la Fundación · ¿Prefieres hacerlo con nosotros? · Ver proyectos e inscribirme»): si se mantiene, a dónde lleva (ahora no tiene destino) y si encaja después de un recorrido que termina en Ofertas y Fórmate.
 
+## Pie de página: consultar con el referente
+
+Puntos abiertos del pie (los ya decididos están aplicados: sin «Archivo del foro», con Directorio y Ofertas en «Explora» y con «Ver portales de Fundación Conecta+» en «La fundación»):
+
+1. **Contacto directo visible:** ¿se pone en el pie un email (y teléfono) de contacto? Indicar cuáles.
+2. **Redes sociales:** ¿tiene la fundación o voluntariado.net perfiles que deban aparecer? Indicar cuáles y sus enlaces.
+3. **Logos de financiadores:** si el portal recibe subvenciones (ministerio, 0,7 % IRPF…), suele ser obligatorio mostrar sus logos. Confirmar si hace falta y conseguir los logos.
+4. **«Configurar cookies»:** solo tiene sentido si la web definitiva tiene un aviso de cookies que se pueda reabrir. Confirmar.
+5. **«Contacta» aparece dos veces** (menú principal y columna «La fundación»): cuando exista la página de contacto, que ambos lleven al mismo sitio.
+6. **Logo en el pie:** ahora es el nombre en texto. Poner el logo de voluntariado.net cuando exista (ver «Logo de voluntariado.net») o, mientras tanto, el de Fundación Conecta+ como en la cabecera.
+7. **Pie en móvil:** el mockup de móvil plegaba las columnas en desplegables. Ahora están abiertas en dos columnas (recomendado para usuarios con poca experiencia). Confirmar.
+8. **Franja «¿Empezamos?» en 6 pasos:** decidir si en `6-pasos.html` el botón «Hazte voluntario/a» se sustituye por «Ver ofertas abiertas» o si la franja se quita en esa página.
+
