@@ -33,3 +33,7 @@ Ahora las 15 preguntas están en Conoce. En WordPress, valorar una página de «
 
 La sección «Hazte voluntario/a» tiene tres páginas (6 pasos, Directorio de entidades y Ofertas), pero el menú solo lleva a 6 pasos. Valorar convertir ese enlace en un desplegable (como en el HUB de Fundación Conecta+) con: «Empieza en 6 pasos», «Busca una entidad» y «Ofertas de voluntariado», para que cada persona elija su puerta desde cualquier página. Afecta a la cabecera de escritorio y al menú de móvil (accesible con teclado: botón con aria-expanded y Esc para cerrar).
 
+## 6 pasos: llamada final «¿Prefieres hacerlo con nosotros?»
+
+Repasar y decidir qué hacer con el bloque final de `6-pasos.html` («Voluntariado con la Fundación · ¿Prefieres hacerlo con nosotros? · Ver proyectos e inscribirme»): si se mantiene, a dónde lleva (ahora no tiene destino) y si encaja después de un recorrido que termina en Ofertas y Fórmate.
+
