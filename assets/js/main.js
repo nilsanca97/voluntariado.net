@@ -77,10 +77,18 @@
     var primera = $('main > :first-child');
     var sinFoto = !primera || !primera.classList.contains('hero');
     var ultimaY = window.scrollY;
+    // Durante un salto a una sección (chips de Conoce) la cabecera se queda escondida, para que se vea la barra de chips y el título
+    var saltando = false, saltoT = null;
+    window.vnSaltoSeccion = function (ms) {
+      saltando = true; mostrar(false);
+      clearTimeout(saltoT);
+      saltoT = setTimeout(function () { saltando = false; ultimaY = window.scrollY; }, ms);
+    };
     function alHacerScroll() {
       var y = window.scrollY;
       var d = y - ultimaY;
       cab.classList.toggle('cab--solida', sinFoto || y > 40);
+      if (saltando) { ultimaY = y; return; }
       var ocupada = cab.classList.contains('cab--abierta') || !buscador.hidden || cab.contains(document.activeElement);
       if (d > 0 && y > 400 && !ocupada) mostrar(false);
       else if (d < 0 || y <= 400) mostrar(true);
@@ -233,6 +241,34 @@
   function initSubnav() {
     var nav = $('.subnav');
     if (!nav || !('IntersectionObserver' in window)) return;
+    // Chips de sección (del hero y de la barra): la sección queda con su título justo debajo de la barra de chips
+    function saltar(id, suave) {
+      var sec = document.getElementById(id);
+      if (!sec) return false;
+      var pad = parseFloat(getComputedStyle(sec).paddingTop) || 0;
+      var y = sec.getBoundingClientRect().top + window.scrollY + pad - (8 + nav.offsetHeight + 24);
+      if (window.vnSaltoSeccion) window.vnSaltoSeccion(suave ? 1200 : 300);
+      window.scrollTo({ top: Math.max(0, y), behavior: suave && !reducido.matches ? 'smooth' : 'auto' });
+      var tit = $('h2', sec);
+      if (tit) { tit.setAttribute('tabindex', '-1'); tit.focus({ preventScroll: true }); }
+      return true;
+    }
+    $$('.subnav a[href^="#"], .hero__ancla[href^="#"]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        var id = a.getAttribute('href').slice(1);
+        if (saltar(id, true)) { e.preventDefault(); if (history.pushState) history.pushState(null, '', '#' + id); }
+      });
+    });
+    window.addEventListener('hashchange', function () {
+      var h2 = window.location.hash.slice(1);
+      if ($$('.subnav a').some(function (a) { return a.getAttribute('href') === '#' + h2; })) setTimeout(function () { saltar(h2, false); }, 30);
+    });
+    if (window.location.hash) {
+      var h = window.location.hash.slice(1);
+      if ($$('.subnav a').some(function (a) { return a.getAttribute('href') === '#' + h; })) {
+        window.addEventListener('load', function () { setTimeout(function () { saltar(h, false); }, 60); });
+      }
+    }
     var enlaces = $$('a[href^="#"]', nav);
     var secciones = enlaces.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); }).filter(Boolean);
     function marcar(id) {
