@@ -453,7 +453,10 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
 }
 .rapida button:hover { background: var(--blanco); }
 @media (max-width: 760px) {
-  .hero--inicio { padding-top: calc(var(--cab-total) + 170px); }
+  /* Móvil: la foto y el texto ocupan exactamente la primera pantalla; el formulario «¿Qué buscas?» queda justo debajo */
+  .hero--inicio { padding-top: calc(var(--cab-total) + 24px); padding-bottom: 40px; }
+  .hero--inicio .hero__img, .hero--inicio::before { bottom: auto; height: 100vh; height: 100svh; }
+  .hero--inicio .hero__txt { justify-content: flex-end; min-height: calc(100vh - var(--cab-total) - 64px); min-height: calc(100svh - var(--cab-total) - 64px); }
   .rapida { flex-basis: 100%; padding: 22px; }
 }
 
