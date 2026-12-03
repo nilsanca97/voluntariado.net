@@ -526,6 +526,16 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
 .puerta__tit { font-size: clamp(36px, 4.2vw, 60px); line-height: 1; font-weight: 300; font-style: italic; letter-spacing: -.05em; color: var(--tinta); }
 .puerta__tit--magenta { color: var(--magenta-texto); }
 .puerta > p { font-size: 15px; line-height: 1.6; color: var(--texto-2); }
+@media (max-width: 760px) {
+  /* Móvil: cada puerta en su tarjeta, con color distinto, para reconocer la tuya de un vistazo */
+  .puertas { gap: 16px; }
+  .puerta { gap: 12px; padding: 24px 20px 12px; border-radius: 24px; }
+  .puerta:first-child { background: var(--blanco); border: 1px solid var(--linea-fuerte); }
+  .puerta:last-child { background: var(--rosa); }
+  .puerta__tit { font-size: 36px; }
+  .puerta .lista-enlaces { border-bottom: 0; }
+  .puerta .lista-enlaces a { font-size: 16px; }
+}
 
 /* ---------- Tipos en «cortina» ---------- */
 .cortinas { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; list-style: none; padding: 0; }
