@@ -20,3 +20,7 @@ Cuando estén las fotos: adjuntarlas indicando el hueco (N4, F1, F2). Las que es
 
 - Las 10 fotos de los tipos de voluntariado salen en la Home y en Conoce (es el mismo bloque de «cortinas»).
 - Las tarjetas del Directorio, de la Ficha de entidad («Entidades parecidas») y de Ofertas usan la foto de su tipo como **imagen por defecto** cuando la entidad o la oferta no tiene imagen propia, tal como indican las notas de montaje.
+
+## Historias: ¿página propia en el futuro?
+
+Ahora las 10 historias están en Conoce (en móvil: 3 visibles y «Ver más historias»). Valorar una página propia de testimonios si las historias crecen mucho (30–50 o más), si cada una tendrá contenido ampliado (texto largo, entrevista, vídeo, foto real) o si se quieren filtrar por tipo de voluntariado o lugar. En ese caso: 3 historias destacadas en Conoce + enlace «Ver todas las historias →».

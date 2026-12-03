@@ -375,6 +375,19 @@
     });
   }
 
+  /* ---------- Conoce · historias en móvil (3 + «Ver más historias») ---------- */
+  function initHistoriasMovil() {
+    var m = $('[data-hist-movil]');
+    if (!m) return;
+    var b = $('[data-hist-mas]', m);
+    b.addEventListener('click', function () {
+      var ocultas = $$('.hist-card[hidden]', m);
+      ocultas.forEach(function (h) { h.hidden = false; });
+      b.remove();
+      if (ocultas[0]) ocultas[0].focus({ preventScroll: true });
+    });
+  }
+
   /* ---------- 6 pasos · línea de metro ---------- */
   function initMetro() {
     var m = $('[data-metro]');
@@ -1019,6 +1032,7 @@
     initCarrusel();
     initDerechos();
     initDerechosMovil();
+    initHistoriasMovil();
     initMetro();
     initDirectorio();
     initOfertas();
