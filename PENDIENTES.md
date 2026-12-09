@@ -45,7 +45,10 @@ Puntos abiertos del pie (los ya decididos están aplicados: sin «Archivo del fo
 2. **Redes sociales:** ¿tiene la fundación o voluntariado.net perfiles que deban aparecer? Indicar cuáles y sus enlaces.
 3. **Logos de financiadores:** si el portal recibe subvenciones (ministerio, 0,7 % IRPF…), suele ser obligatorio mostrar sus logos. Confirmar si hace falta y conseguir los logos.
 4. **«Configurar cookies»:** solo tiene sentido si la web definitiva tiene un aviso de cookies que se pueda reabrir. Confirmar.
-5. **«Contacta» aparece dos veces** (menú principal y columna «La fundación»): cuando exista la página de contacto, que ambos lleven al mismo sitio.
 6. **Logo en el pie:** ahora es el nombre en texto. Poner el logo de voluntariado.net cuando exista (ver «Logo de voluntariado.net») o, mientras tanto, el de Fundación Conecta+ como en la cabecera.
 7. **Pie en móvil:** el mockup de móvil plegaba las columnas en desplegables. Ahora están abiertas en dos columnas (recomendado para usuarios con poca experiencia). Confirmar.
+
+## Contacta: datos reales
+
+En `contacta.html` faltan los datos reales de voluntariado.net: teléfono, email de contacto y horario de atención (ahora entre corchetes). Las sedes son las de Fundación Conecta+ (las mismas que en Gestión Tercer Sector): confirmar que son correctas para voluntariado.net. La foto de la primera pantalla es pequeña (357 px, recorte circular): si se quiere a mayor tamaño, conseguir el original.
 

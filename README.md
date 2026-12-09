@@ -16,6 +16,7 @@ Web estática (HTML, CSS y JavaScript sin frameworks) que convierte el mockup de
 /formate.html            Fórmate › Catálogo de cursos
 /para-entidades.html     Para entidades (3 formularios)
 /actualidad.html         Actualidad y recursos
+/contacta.html           Contacto (formulario y sedes)
 /assets/css/styles.css   Hoja de estilos única (variables CSS en :root)
 /assets/js/main.js       Toda la interactividad
 /assets/img/             Fotos de la biblioteca de medios

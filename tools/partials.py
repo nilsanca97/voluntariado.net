@@ -27,6 +27,7 @@ DESTINO = {
     "formate": "formate.html",
     "actualidad": "actualidad.html",
     "entidades": "para-entidades.html",
+    "contacta": "contacta.html",
 }
 
 

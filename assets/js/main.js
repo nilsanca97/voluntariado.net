@@ -831,6 +831,63 @@
     });
   }
 
+  /* ---------- Contacta · formulario (solo validación en el navegador) ---------- */
+  function initContacto() {
+    var f = $('[data-form-contacto]');
+    if (!f) return;
+    var campoEnt = $('[data-campo-entidad]', f);
+    var inEnt = $('#ct-entidad', f);
+    $$('input[name="motivo"]', f).forEach(function (r) {
+      r.addEventListener('change', function () {
+        var esEnt = r.value === 'entidad' && r.checked;
+        campoEnt.hidden = !esEnt;
+        inEnt.required = esEnt;
+      });
+    });
+    function error(campo, msg, lista) {
+      campo.setAttribute('aria-invalid', 'true');
+      var p = document.createElement('p');
+      p.className = 'error-campo'; p.id = (campo.id || campo.name) + '-error'; p.textContent = msg;
+      (campo.closest('.fl, fieldset, .consentimiento')).appendChild(p);
+      campo.setAttribute('aria-describedby', p.id);
+      lista.push({ id: campo.id, msg: msg });
+    }
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      $$('.error-campo', f).forEach(function (x) { x.remove(); });
+      $$('[aria-invalid]', f).forEach(function (x) { x.removeAttribute('aria-invalid'); x.removeAttribute('aria-describedby'); });
+      var errores = [];
+      var motivo = $('input[name="motivo"]:checked', f);
+      var primero = $('input[name="motivo"]', f);
+      if (!primero.id) primero.id = 'ct-motivo';
+      if (!motivo) error(primero, 'Elige para qué nos escribes.', errores);
+      if (!inEnt.hidden && !inEnt.value.trim()) error(inEnt, 'Escribe el nombre de tu entidad.', errores);
+      var nombre = $('#ct-nombre', f), correo = $('#ct-correo', f), msg = $('#ct-mensaje', f), cons = $('#ct-consent', f);
+      if (!nombre.value.trim()) error(nombre, 'Escribe tu nombre.', errores);
+      if (!correo.value.trim()) error(correo, 'Escribe tu correo.', errores);
+      else if (!correo.validity.valid) error(correo, 'Revisa el correo: falta la @ o el dominio.', errores);
+      if (!msg.value.trim()) error(msg, 'Escribe tu mensaje.', errores);
+      if (!cons.checked) error(cons, 'Tienes que aceptar la política de privacidad.', errores);
+      var caja = $('[data-errores]', f), ok = $('[data-ok]', f);
+      if (errores.length) {
+        ok.hidden = true;
+        caja.innerHTML = '<h3>' + (errores.length === 1 ? 'Hay 1 campo por revisar' : 'Hay ' + errores.length + ' campos por revisar') + '</h3><ul>' +
+          errores.map(function (er) { return '<li><a href="#' + er.id + '">' + er.msg + '</a></li>'; }).join('') + '</ul>';
+        caja.hidden = false; caja.focus();
+      } else {
+        caja.hidden = true;
+        ok.innerHTML = '<strong>Todo correcto.</strong> Esto es un prototipo: el mensaje se ha validado en tu navegador, pero no se ha enviado nada.';
+        ok.hidden = false; ok.focus();
+      }
+    });
+    $('[data-errores]', f).addEventListener('click', function (e) {
+      var a = e.target.closest('a'); if (!a) return;
+      e.preventDefault();
+      var c = document.getElementById(a.getAttribute('href').slice(1));
+      if (c) { c.focus(); c.scrollIntoView({ block: 'center' }); }
+    });
+  }
+
   /* ---------- Actualidad ---------- */
   function initActualidad() {
     var d = $('[data-actualidad]');
@@ -1044,6 +1101,7 @@
     initFormate();
     initEntidades();
     initActualidad();
+    initContacto();
     initCompartir();
     initCinta();
     initRail();
