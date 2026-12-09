@@ -50,5 +50,5 @@ Puntos abiertos del pie (los ya decididos están aplicados: sin «Archivo del fo
 
 ## Contacta: datos reales
 
-En `contacta.html` faltan los datos reales de voluntariado.net: teléfono, email de contacto y horario de atención (ahora entre corchetes). Las sedes son las de Fundación Conecta+ (las mismas que en Gestión Tercer Sector): confirmar que son correctas para voluntariado.net. La foto de fondo de la primera pantalla sale de un recorte circular de 357 px ampliado y suavizado: conseguir el original a buena resolución (mínimo 1920 px de ancho) para que se vea nítida.
+En `contacta.html` faltan los datos reales de voluntariado.net: teléfono, email de contacto y horario de atención (ahora entre corchetes). Las sedes son las de Fundación Conecta+ (las mismas que en Gestión Tercer Sector): confirmar que son correctas para voluntariado.net.
 
