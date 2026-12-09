@@ -1309,13 +1309,6 @@ body:has(.subnav) main [id] { scroll-margin-top: calc(var(--cab-total) + 90px); 
 /* ==========================================================================
    CONTACTA
    ========================================================================== */
-.hero--contacto { background: radial-gradient(ellipse 50% 70% at 78% 45%, rgba(206, 11, 165, .35), rgba(13, 10, 13, 0) 70%), var(--noche); }
-.hero--contacto::before { background: none; }
-.hero--contacto .hero__in { align-items: center; }
-.hero__circulo {
-  flex: 0 0 auto; width: clamp(200px, 24vw, 320px); height: auto; border-radius: 50%;
-  box-shadow: 0 0 0 10px rgba(248, 241, 246, .06), 0 0 0 1px rgba(248, 241, 246, .2), 0 30px 80px rgba(206, 11, 165, .35);
-}
 .contacto { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 32px; align-items: start; }
 .contacto__fila { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .contacto__lado { display: flex; flex-direction: column; gap: 14px; }
@@ -1342,9 +1335,6 @@ body:has(.subnav) main [id] { scroll-margin-top: calc(var(--cab-total) + 90px); 
   .sedes { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 760px) {
-  .hero--contacto .hero__in { gap: 20px; }
-  .hero--contacto { padding-top: calc(var(--cab-total) + 32px); }
-  .hero__circulo { order: -1; width: 150px; }
   .contacto__fila, .sedes { grid-template-columns: 1fr; }
 }
 
