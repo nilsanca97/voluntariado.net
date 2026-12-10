@@ -2,7 +2,7 @@
 
 ## Logo de voluntariado.net
 
-Preguntar si existe un logotipo de **voluntariado.net** (archivo SVG o PNG con fondo transparente). Ahora la cabecera lleva el logo de Fundación Conecta+ (`assets/img/logo-fundacion-conecta.png`) seguido del nombre «voluntariado.net» escrito en texto, y el pie solo lleva el nombre en texto. Cuando esté el logo, sustituirlo en `partials/cabecera.html` y `partials/pie.html` y ejecutar `python3 tools/partials.py`.
+Ya está en la cabecera (`assets/img/logo-voluntariado-claro.png`, versión clara para fondo oscuro, y `logo-voluntariado.png`, original). Pendiente: pedir el logo en SVG (el PNG recibido mide 297 × 47 px y en pantallas de alta densidad se ve algo blando), confirmar con el referente si la versión clara (con «VOLUNTARIADO» en blanco) es válida y ponerlo también en el pie (`partials/pie.html`).
 
 ## Fotos: 3 fotos que aún se repiten
 

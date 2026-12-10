@@ -63,7 +63,7 @@ Flotante, como la del HUB de Fundación Conecta+: transparente sobre la foto de 
 
 **Nota para revisiones con axe:** en la Home, axe puede marcar el texto de la cabecera transparente como «contraste insuficiente» porque calcula contra el fondo blanco de la página y no ve la foto que hay detrás. Es un falso positivo: cada primera pantalla lleva una capa oscura en la parte de arriba (70 % de opacidad, más el degradado lateral), así que incluso sobre un píxel blanco de la foto el fondo efectivo es, como mucho, un gris medio (rgb 86, 86, 86), y el contraste del texto claro es de 6,9:1 o más.
 
-Con la cabecera sólida (cristal malva al 66 %, el tono del HUB), axe solo marca el «.net» magenta del logotipo (2:1). Las pautas WCAG (1.4.3) eximen del requisito de contraste al texto que forma parte de un logotipo; el resto del texto de la cabecera supera 5:1 incluso sobre las secciones blancas.
+Con la cabecera sólida (cristal malva al 66 %, el tono del HUB), todo el texto de la cabecera supera 5:1 incluso sobre las secciones blancas. Los logos de voluntariado.net y de Fundación Conecta+ son imágenes; en la cabecera se usa la versión clara del logo de voluntariado.net (`logo-voluntariado-claro.png`, «VOLUNTARIADO» en blanco) y la original queda en `logo-voluntariado.png` para fondos claros.
 
 ## Cabecera y pie comunes
 
